@@ -1,0 +1,60 @@
+{
+  "title": "Gailuen jarraitzaile pasiboa",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Gehitu gailuen jarraitzaile pasiboa",
+        "description": "Aukeratu gailuaren izena eta etxeko presentzia modu pasiboan kontrolatzeko interfazeak.",
+        "data": {
+          "name": "Gailuaren izena",
+          "interfaces": "Interfazeak"
+        }
+      },
+      "configure": {
+        "title": "Konfiguratu Interfazeak",
+        "description": "Eman sareko helbidea eta/edo MAC helbidea. DHCP dinamikorako, MAC helbide batek automatikoki ebatziko du uneko IPa.",
+        "data": {
+          "lan_ip": "LAN IP / Ostalari izena",
+          "lan_mac": "LAN MAC helbidea (DHCP)",
+          "wlan_ip": "WLAN IP / Ostalari izena",
+          "wlan_mac": "WLAN MAC helbidea (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC helbidea",
+          "consider_home": "Kontuan hartu etxeko denbora-muga (segundoak)",
+          "ping_interval": "Ping tartea (segundoak)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Hautatu gutxienez interfaze bat.",
+      "missing_lan_credentials": "Eman gutxienez LAN IP edo LAN MAC helbide bat.",
+      "missing_wlan_credentials": "Eman gutxienez WLAN IP edo WLAN MAC helbide bat.",
+      "invalid_mac": "MAC helbide-formatu baliogabea (adibidez, AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Gailu hau jada konfiguratuta dago."
+    },
+    "abort": {
+      "already_configured": "Gailu hau jada konfiguratuta dago."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Gailuaren jarraipenaren aukerak",
+        "description": "Eguneratu sareko helbideak, MACak edo gailu honen denbora-muga-tarteak.",
+        "data": {
+          "lan_ip": "LAN IP / Ostalari izena",
+          "lan_mac": "LAN MAC helbidea (DHCP)",
+          "wlan_ip": "WLAN IP / Ostalari izena",
+          "wlan_mac": "WLAN MAC helbidea (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC helbidea",
+          "consider_home": "Kontuan hartu etxeko denbora-muga (segundoak)",
+          "ping_interval": "Ping tartea (segundoak)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Eman gutxienez LAN IP edo LAN MAC helbide bat.",
+      "missing_wlan_credentials": "Eman gutxienez WLAN IP edo WLAN MAC helbide bat.",
+      "invalid_mac": "MAC helbide-formatu baliogabea (adibidez, AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "title": "Passiivinen laiteseuranta",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Lisää passiivisen laitteen seuranta",
+        "description": "Valitse laitteen nimi ja liitännät, joilla seurataan passiivisesti läsnäoloa kotona.",
+        "data": {
+          "name": "Laitteen nimi",
+          "interfaces": "Liitännät"
+        }
+      },
+      "configure": {
+        "title": "Määritä liitännät",
+        "description": "Anna verkko-osoite ja/tai MAC-osoite. Dynaamisessa DHCP:ssä MAC-osoite ratkaisee automaattisesti nykyisen IP-osoitteen.",
+        "data": {
+          "lan_ip": "LAN IP / isäntänimi",
+          "lan_mac": "LAN MAC-osoite (DHCP)",
+          "wlan_ip": "WLAN IP / isäntänimi",
+          "wlan_mac": "WLAN MAC-osoite (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC-osoite",
+          "consider_home": "Harkitse kotiaikakatkaisua (sekunteina)",
+          "ping_interval": "Ping-väli (sekuntia)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Valitse vähintään yksi käyttöliittymä.",
+      "missing_lan_credentials": "Anna vähintään LAN-IP- tai LAN-MAC-osoite.",
+      "missing_wlan_credentials": "Anna vähintään WLAN-IP- tai WLAN-MAC-osoite.",
+      "invalid_mac": "Virheellinen MAC-osoitemuoto (esim. AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Tämä laite on jo määritetty."
+    },
+    "abort": {
+      "already_configured": "Tämä laite on jo määritetty."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Laitteen seurantavaihtoehdot",
+        "description": "Päivitä tämän laitteen verkko-osoitteet, MAC-osoitteet tai aikakatkaisuvälit.",
+        "data": {
+          "lan_ip": "LAN IP / isäntänimi",
+          "lan_mac": "LAN MAC-osoite (DHCP)",
+          "wlan_ip": "WLAN IP / isäntänimi",
+          "wlan_mac": "WLAN MAC-osoite (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC-osoite",
+          "consider_home": "Harkitse kotiaikakatkaisua (sekunteina)",
+          "ping_interval": "Ping-väli (sekuntia)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Anna vähintään LAN-IP- tai LAN-MAC-osoite.",
+      "missing_wlan_credentials": "Anna vähintään WLAN-IP- tai WLAN-MAC-osoite.",
+      "invalid_mac": "Virheellinen MAC-osoitemuoto (esim. AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

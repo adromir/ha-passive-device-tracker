@@ -1,0 +1,60 @@
+{
+  "title": "Passiv enhetssporing",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Legg til passiv enhetssporing",
+        "description": "Velg et enhetsnavn og grensesnittene for passivt å overvåke for tilstedeværelse i hjemmet.",
+        "data": {
+          "name": "Enhetsnavn",
+          "interfaces": "Grensesnitt"
+        }
+      },
+      "configure": {
+        "title": "Konfigurer grensesnitt",
+        "description": "Oppgi nettverksadressen og/eller MAC-adressen. For dynamisk DHCP vil en MAC-adresse automatisk løse gjeldende IP.",
+        "data": {
+          "lan_ip": "LAN IP / vertsnavn",
+          "lan_mac": "LAN MAC-adresse (DHCP)",
+          "wlan_ip": "WLAN IP / vertsnavn",
+          "wlan_mac": "WLAN MAC-adresse (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC-adresse",
+          "consider_home": "Vurder hjemmetidsavbrudd (sekunder)",
+          "ping_interval": "Ping-intervall (sekunder)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Velg minst ett grensesnitt.",
+      "missing_lan_credentials": "Oppgi minst en LAN IP- eller LAN MAC-adresse.",
+      "missing_wlan_credentials": "Oppgi minst en WLAN IP- eller WLAN MAC-adresse.",
+      "invalid_mac": "Ugyldig MAC-adresseformat (f.eks. AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Denne enheten er allerede konfigurert."
+    },
+    "abort": {
+      "already_configured": "Denne enheten er allerede konfigurert."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Alternativer for enhetssporing",
+        "description": "Oppdater nettverksadresser, MAC-er eller tidsavbruddsintervaller for denne enheten.",
+        "data": {
+          "lan_ip": "LAN IP / vertsnavn",
+          "lan_mac": "LAN MAC-adresse (DHCP)",
+          "wlan_ip": "WLAN IP / vertsnavn",
+          "wlan_mac": "WLAN MAC-adresse (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC-adresse",
+          "consider_home": "Vurder hjemmetidsavbrudd (sekunder)",
+          "ping_interval": "Ping-intervall (sekunder)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Oppgi minst en LAN IP- eller LAN MAC-adresse.",
+      "missing_wlan_credentials": "Oppgi minst en WLAN IP- eller WLAN MAC-adresse.",
+      "invalid_mac": "Ugyldig MAC-adresseformat (f.eks. AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

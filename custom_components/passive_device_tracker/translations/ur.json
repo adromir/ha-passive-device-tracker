@@ -1,0 +1,60 @@
+{
+  "title": "غیر فعال ڈیوائس ٹریکر",
+  "config": {
+    "step": {
+      "user": {
+        "title": "غیر فعال ڈیوائس ٹریکر شامل کریں۔",
+        "description": "گھر میں موجودگی کی غیر فعال نگرانی کے لیے آلہ کا نام اور انٹرفیس کا انتخاب کریں۔",
+        "data": {
+          "name": "ڈیوائس کا نام",
+          "interfaces": "انٹرفیس"
+        }
+      },
+      "configure": {
+        "title": "انٹرفیس کو ترتیب دیں۔",
+        "description": "نیٹ ورک ایڈریس اور/یا MAC ایڈریس فراہم کریں۔ متحرک DHCP کے لیے، ایک MAC پتہ خود بخود موجودہ IP کو حل کر دے گا۔",
+        "data": {
+          "lan_ip": "LAN IP / میزبان نام",
+          "lan_mac": "LAN MAC ایڈریس (DHCP)",
+          "wlan_ip": "WLAN IP / میزبان نام",
+          "wlan_mac": "WLAN MAC ایڈریس (DHCP)",
+          "bluetooth_mac": "بلوٹوتھ میک ایڈریس",
+          "consider_home": "ہوم ٹائم آؤٹ پر غور کریں (سیکنڈز)",
+          "ping_interval": "پنگ وقفہ (سیکنڈ)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "کم از کم ایک انٹرفیس منتخب کریں۔",
+      "missing_lan_credentials": "کم از کم ایک LAN IP یا LAN MAC ایڈریس فراہم کریں۔",
+      "missing_wlan_credentials": "کم از کم ایک WLAN IP یا WLAN MAC پتہ فراہم کریں۔",
+      "invalid_mac": "غلط MAC ایڈریس فارمیٹ (جیسے AA:BB:CC:DD:EE:FF)۔",
+      "already_configured": "یہ آلہ پہلے سے ترتیب شدہ ہے۔"
+    },
+    "abort": {
+      "already_configured": "یہ آلہ پہلے سے ترتیب شدہ ہے۔"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "ڈیوائس ٹریکر کے اختیارات",
+        "description": "اس ڈیوائس کے لیے نیٹ ورک ایڈریس، MACs، یا ٹائم آؤٹ وقفے کو اپ ڈیٹ کریں۔",
+        "data": {
+          "lan_ip": "LAN IP / میزبان نام",
+          "lan_mac": "LAN MAC ایڈریس (DHCP)",
+          "wlan_ip": "WLAN IP / میزبان نام",
+          "wlan_mac": "WLAN MAC ایڈریس (DHCP)",
+          "bluetooth_mac": "بلوٹوتھ میک ایڈریس",
+          "consider_home": "ہوم ٹائم آؤٹ پر غور کریں (سیکنڈز)",
+          "ping_interval": "پنگ وقفہ (سیکنڈ)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "کم از کم ایک LAN IP یا LAN MAC ایڈریس فراہم کریں۔",
+      "missing_wlan_credentials": "کم از کم ایک WLAN IP یا WLAN MAC پتہ فراہم کریں۔",
+      "invalid_mac": "غلط MAC ایڈریس فارمیٹ (جیسے AA:BB:CC:DD:EE:FF)۔"
+    }
+  }
+}

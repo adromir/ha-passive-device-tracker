@@ -1,0 +1,60 @@
+{
+  "title": "Passive Device Tracker",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Bættu við Passive Device Tracker",
+        "description": "Veldu heiti tækis og viðmót til að fylgjast með aðgerðalausri eftirliti með viðveru heima.",
+        "data": {
+          "name": "Nafn tækis",
+          "interfaces": "Viðmót"
+        }
+      },
+      "configure": {
+        "title": "Stilla tengi",
+        "description": "Gefðu upp netfang og/eða MAC vistfang. Fyrir kraftmikið DHCP mun MAC vistfang sjálfkrafa leysa núverandi IP.",
+        "data": {
+          "lan_ip": "LAN IP / Hostname",
+          "lan_mac": "LAN MAC vistfang (DHCP)",
+          "wlan_ip": "WLAN IP / Hostname",
+          "wlan_mac": "WLAN MAC vistfang (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC vistfang",
+          "consider_home": "Íhugaðu tímamörk heima (sekúndur)",
+          "ping_interval": "Ping bil (sekúndur)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Veldu að minnsta kosti eitt viðmót.",
+      "missing_lan_credentials": "Gefðu upp að minnsta kosti LAN IP eða LAN MAC vistfang.",
+      "missing_wlan_credentials": "Gefðu upp að minnsta kosti WLAN IP eða WLAN MAC vistfang.",
+      "invalid_mac": "Ógilt snið MAC vistfanga (t.d. AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Þetta tæki er þegar stillt."
+    },
+    "abort": {
+      "already_configured": "Þetta tæki er þegar stillt."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Valkostir tækjarakningar",
+        "description": "Uppfærðu netföng, MAC eða tímamörk fyrir þetta tæki.",
+        "data": {
+          "lan_ip": "LAN IP / Hostname",
+          "lan_mac": "LAN MAC vistfang (DHCP)",
+          "wlan_ip": "WLAN IP / Hostname",
+          "wlan_mac": "WLAN MAC vistfang (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC vistfang",
+          "consider_home": "Íhugaðu tímamörk heima (sekúndur)",
+          "ping_interval": "Ping bil (sekúndur)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Gefðu upp að minnsta kosti LAN IP eða LAN MAC vistfang.",
+      "missing_wlan_credentials": "Gefðu upp að minnsta kosti WLAN IP eða WLAN MAC vistfang.",
+      "invalid_mac": "Ógilt snið MAC vistfanga (t.d. AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

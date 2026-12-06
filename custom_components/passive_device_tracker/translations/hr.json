@@ -1,0 +1,60 @@
+{
+  "title": "Praćenje pasivnih uređaja",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dodaj pasivni uređaj za praćenje",
+        "description": "Odaberite naziv uređaja i sučelja za pasivno praćenje prisutnosti kod kuće.",
+        "data": {
+          "name": "Naziv uređaja",
+          "interfaces": "sučelja"
+        }
+      },
+      "configure": {
+        "title": "Konfigurirajte sučelja",
+        "description": "Navedite mrežnu adresu i/ili MAC adresu. Za dinamički DHCP, MAC adresa će automatski razriješiti trenutni IP.",
+        "data": {
+          "lan_ip": "LAN IP / ime glavnog računala",
+          "lan_mac": "LAN MAC adresa (DHCP)",
+          "wlan_ip": "WLAN IP / ime glavnog računala",
+          "wlan_mac": "WLAN MAC adresa (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC adresa",
+          "consider_home": "Uzmite u obzir vrijeme čekanja kod kuće (sekunde)",
+          "ping_interval": "Interval pinga (sekunde)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Odaberite barem jedno sučelje.",
+      "missing_lan_credentials": "Navedite barem LAN IP ili LAN MAC adresu.",
+      "missing_wlan_credentials": "Navedite barem WLAN IP ili WLAN MAC adresu.",
+      "invalid_mac": "Nevažeći format MAC adrese (npr. AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Ovaj uređaj je već konfiguriran."
+    },
+    "abort": {
+      "already_configured": "Ovaj uređaj je već konfiguriran."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcije praćenja uređaja",
+        "description": "Ažurirajte mrežne adrese, MAC-ove ili intervale čekanja za ovaj uređaj.",
+        "data": {
+          "lan_ip": "LAN IP / ime glavnog računala",
+          "lan_mac": "LAN MAC adresa (DHCP)",
+          "wlan_ip": "WLAN IP / ime glavnog računala",
+          "wlan_mac": "WLAN MAC adresa (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC adresa",
+          "consider_home": "Uzmite u obzir vrijeme čekanja kod kuće (sekunde)",
+          "ping_interval": "Interval pinga (sekunde)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Navedite barem LAN IP ili LAN MAC adresu.",
+      "missing_wlan_credentials": "Navedite barem WLAN IP ili WLAN MAC adresu.",
+      "invalid_mac": "Nevažeći format MAC adrese (npr. AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

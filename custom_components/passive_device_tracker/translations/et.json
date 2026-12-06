@@ -1,0 +1,60 @@
+{
+  "title": "Passiivse seadme jälgija",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Lisage passiivse seadme jälgija",
+        "description": "Valige kodus viibimise passiivseks jälgimiseks seadme nimi ja liidesed.",
+        "data": {
+          "name": "Seadme nimi",
+          "interfaces": "Liidesed"
+        }
+      },
+      "configure": {
+        "title": "Liideste konfigureerimine",
+        "description": "Sisestage võrguaadress ja/või MAC-aadress. Dünaamilise DHCP puhul lahendab MAC-aadress automaatselt praeguse IP.",
+        "data": {
+          "lan_ip": "LAN IP / hostinimi",
+          "lan_mac": "LAN MAC-aadress (DHCP)",
+          "wlan_ip": "WLAN-i IP / hostinimi",
+          "wlan_mac": "WLAN-i MAC-aadress (DHCP)",
+          "bluetooth_mac": "Bluetoothi MAC-aadress",
+          "consider_home": "Kaaluge kodu ajalõpu (sekundites)",
+          "ping_interval": "Pingi intervall (sekundites)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Valige vähemalt üks liides.",
+      "missing_lan_credentials": "Esitage vähemalt LAN-i IP- või LAN-i MAC-aadress.",
+      "missing_wlan_credentials": "Esitage vähemalt WLAN-i IP- või WLAN-i MAC-aadress.",
+      "invalid_mac": "Kehtetu MAC-aadressi vorming (nt AA:BB:CC:DD:EE:FF).",
+      "already_configured": "See seade on juba konfigureeritud."
+    },
+    "abort": {
+      "already_configured": "See seade on juba konfigureeritud."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Seadme jälgija valikud",
+        "description": "Värskendage selle seadme võrguaadresse, MAC-e või ajalõpu intervalle.",
+        "data": {
+          "lan_ip": "LAN IP / hostinimi",
+          "lan_mac": "LAN MAC-aadress (DHCP)",
+          "wlan_ip": "WLAN-i IP / hostinimi",
+          "wlan_mac": "WLAN-i MAC-aadress (DHCP)",
+          "bluetooth_mac": "Bluetoothi MAC-aadress",
+          "consider_home": "Kaaluge kodu ajalõpu (sekundites)",
+          "ping_interval": "Pingi intervall (sekundites)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Esitage vähemalt LAN-i IP- või LAN-i MAC-aadress.",
+      "missing_wlan_credentials": "Esitage vähemalt WLAN-i IP- või WLAN-i MAC-aadress.",
+      "invalid_mac": "Kehtetu MAC-aadressi vorming (nt AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

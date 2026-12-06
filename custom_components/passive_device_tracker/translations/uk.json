@@ -1,0 +1,60 @@
+{
+  "title": "Пасивний трекер пристроїв",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Додати пасивне відстеження пристроїв",
+        "description": "Виберіть назву пристрою та інтерфейси для пасивного моніторингу присутності вдома.",
+        "data": {
+          "name": "Назва пристрою",
+          "interfaces": "Інтерфейси"
+        }
+      },
+      "configure": {
+        "title": "Налаштувати інтерфейси",
+        "description": "Введіть адресу мережі та/або MAC-адресу. Для динамічного DHCP MAC-адреса автоматично визначить поточну IP-адресу.",
+        "data": {
+          "lan_ip": "LAN IP / ім'я хоста",
+          "lan_mac": "MAC-адреса локальної мережі (DHCP)",
+          "wlan_ip": "WLAN IP / ім'я хоста",
+          "wlan_mac": "MAC-адреса WLAN (DHCP)",
+          "bluetooth_mac": "MAC-адреса Bluetooth",
+          "consider_home": "Розглянемо час очікування вдома (секунди)",
+          "ping_interval": "Інтервал ping (секунди)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Виберіть хоча б один інтерфейс.",
+      "missing_lan_credentials": "Укажіть принаймні IP-адресу локальної мережі або MAC-адресу локальної мережі.",
+      "missing_wlan_credentials": "Укажіть принаймні IP-адресу WLAN або MAC-адресу WLAN.",
+      "invalid_mac": "Недійсний формат MAC-адреси (наприклад, AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Цей пристрій уже налаштовано."
+    },
+    "abort": {
+      "already_configured": "Цей пристрій уже налаштовано."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Параметри відстеження пристрою",
+        "description": "Оновіть мережеві адреси, MAC-адреси або інтервали очікування для цього пристрою.",
+        "data": {
+          "lan_ip": "LAN IP / ім'я хоста",
+          "lan_mac": "MAC-адреса локальної мережі (DHCP)",
+          "wlan_ip": "WLAN IP / ім'я хоста",
+          "wlan_mac": "MAC-адреса WLAN (DHCP)",
+          "bluetooth_mac": "MAC-адреса Bluetooth",
+          "consider_home": "Розглянемо час очікування вдома (секунди)",
+          "ping_interval": "Інтервал ping (секунди)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Укажіть принаймні IP-адресу локальної мережі або MAC-адресу локальної мережі.",
+      "missing_wlan_credentials": "Укажіть принаймні IP-адресу WLAN або MAC-адресу WLAN.",
+      "invalid_mac": "Недійсний формат MAC-адреси (наприклад, AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

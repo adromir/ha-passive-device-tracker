@@ -1,0 +1,60 @@
+{
+  "title": "Pasyvaus įrenginio stebėjimo priemonė",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Pridėkite pasyvaus įrenginio stebėjimo priemonę",
+        "description": "Pasirinkite įrenginio pavadinimą ir sąsajas, kad pasyviai stebėtumėte buvimą namuose.",
+        "data": {
+          "name": "Įrenginio pavadinimas",
+          "interfaces": "Sąsajos"
+        }
+      },
+      "configure": {
+        "title": "Konfigūruoti sąsajas",
+        "description": "Pateikite tinklo adresą ir (arba) MAC adresą. Dinaminiam DHCP atveju MAC adresas automatiškai nustatys esamą IP adresą.",
+        "data": {
+          "lan_ip": "LAN IP / pagrindinio kompiuterio pavadinimas",
+          "lan_mac": "LAN MAC adresas (DHCP)",
+          "wlan_ip": "WLAN IP / pagrindinio kompiuterio pavadinimas",
+          "wlan_mac": "WLAN MAC adresas (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC adresas",
+          "consider_home": "Apsvarstykite namų skirtąjį laiką (sekundėmis)",
+          "ping_interval": "Ping intervalas (sekundėmis)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Pasirinkite bent vieną sąsają.",
+      "missing_lan_credentials": "Pateikite bent LAN IP arba LAN MAC adresą.",
+      "missing_wlan_credentials": "Pateikite bent WLAN IP arba WLAN MAC adresą.",
+      "invalid_mac": "Neteisingas MAC adreso formatas (pvz., AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Šis įrenginys jau sukonfigūruotas."
+    },
+    "abort": {
+      "already_configured": "Šis įrenginys jau sukonfigūruotas."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Įrenginio sekimo parinktys",
+        "description": "Atnaujinkite šio įrenginio tinklo adresus, MAC arba skirtojo laiko intervalus.",
+        "data": {
+          "lan_ip": "LAN IP / pagrindinio kompiuterio pavadinimas",
+          "lan_mac": "LAN MAC adresas (DHCP)",
+          "wlan_ip": "WLAN IP / pagrindinio kompiuterio pavadinimas",
+          "wlan_mac": "WLAN MAC adresas (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC adresas",
+          "consider_home": "Apsvarstykite namų skirtąjį laiką (sekundėmis)",
+          "ping_interval": "Ping intervalas (sekundėmis)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Pateikite bent LAN IP arba LAN MAC adresą.",
+      "missing_wlan_credentials": "Pateikite bent WLAN IP arba WLAN MAC adresą.",
+      "invalid_mac": "Neteisingas MAC adreso formatas (pvz., AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

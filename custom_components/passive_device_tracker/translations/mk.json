@@ -1,0 +1,60 @@
+{
+  "title": "Следење на пасивен уред",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Додадете пасивен уред за следење",
+        "description": "Изберете име на уред и интерфејси за пасивно следење за присуство во домот.",
+        "data": {
+          "name": "Име на уред",
+          "interfaces": "Интерфејси"
+        }
+      },
+      "configure": {
+        "title": "Конфигурирајте интерфејси",
+        "description": "Наведете ја мрежната адреса и/или MAC адресата. За динамичен DHCP, MAC адресата автоматски ќе ја реши тековната IP адреса.",
+        "data": {
+          "lan_ip": "LAN IP / име на домаќин",
+          "lan_mac": "LAN MAC адреса (DHCP)",
+          "wlan_ip": "WLAN IP / име на домаќин",
+          "wlan_mac": "WLAN MAC адреса (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC адреса",
+          "consider_home": "Размислете за истекување на домот (секунди)",
+          "ping_interval": "Пинг интервал (секунди)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Изберете барем еден интерфејс.",
+      "missing_lan_credentials": "Обезбедете барем LAN IP или LAN MAC адреса.",
+      "missing_wlan_credentials": "Обезбедете барем WLAN IP или WLAN MAC адреса.",
+      "invalid_mac": "Неважечки формат на MAC адреса (на пр. AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Овој уред е веќе конфигуриран."
+    },
+    "abort": {
+      "already_configured": "Овој уред е веќе конфигуриран."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Опции за следење на уредот",
+        "description": "Ажурирајте ги мрежните адреси, MAC или интервали на истек на време за овој уред.",
+        "data": {
+          "lan_ip": "LAN IP / име на домаќин",
+          "lan_mac": "LAN MAC адреса (DHCP)",
+          "wlan_ip": "WLAN IP / име на домаќин",
+          "wlan_mac": "WLAN MAC адреса (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC адреса",
+          "consider_home": "Размислете за истекување на домот (секунди)",
+          "ping_interval": "Пинг интервал (секунди)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Обезбедете барем LAN IP или LAN MAC адреса.",
+      "missing_wlan_credentials": "Обезбедете барем WLAN IP или WLAN MAC адреса.",
+      "invalid_mac": "Неважечки формат на MAC адреса (на пр. AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

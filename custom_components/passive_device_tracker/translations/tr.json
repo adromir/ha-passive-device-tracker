@@ -1,0 +1,60 @@
+{
+  "title": "Pasif Cihaz Takibi",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Pasif Cihaz Takipçisi Ekle",
+        "description": "Ev varlığını pasif olarak izlemek için bir cihaz adı ve arayüzler seçin.",
+        "data": {
+          "name": "Cihaz Adı",
+          "interfaces": "Arayüzler"
+        }
+      },
+      "configure": {
+        "title": "Arayüzleri Yapılandırma",
+        "description": "Ağ adresini ve/veya MAC adresini girin. Dinamik DHCP için bir MAC adresi otomatik olarak mevcut IP'yi çözecektir.",
+        "data": {
+          "lan_ip": "LAN IP / Ana Bilgisayar Adı",
+          "lan_mac": "LAN MAC Adresi (DHCP)",
+          "wlan_ip": "WLAN IP / Ana Bilgisayar Adı",
+          "wlan_mac": "WLAN MAC Adresi (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC Adresi",
+          "consider_home": "Evde Zaman Aşımını Düşünün (saniye)",
+          "ping_interval": "Ping Aralığı (saniye)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "En az bir arayüz seçin.",
+      "missing_lan_credentials": "En azından bir LAN IP veya LAN MAC adresi sağlayın.",
+      "missing_wlan_credentials": "En azından bir WLAN IP veya WLAN MAC adresi sağlayın.",
+      "invalid_mac": "Geçersiz MAC adresi biçimi (örn. AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Bu cihaz zaten yapılandırılmış."
+    },
+    "abort": {
+      "already_configured": "Bu cihaz zaten yapılandırılmış."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Cihaz Takip Seçenekleri",
+        "description": "Bu cihaz için ağ adreslerini, MAC'leri veya zaman aşımı aralıklarını güncelleyin.",
+        "data": {
+          "lan_ip": "LAN IP / Ana Bilgisayar Adı",
+          "lan_mac": "LAN MAC Adresi (DHCP)",
+          "wlan_ip": "WLAN IP / Ana Bilgisayar Adı",
+          "wlan_mac": "WLAN MAC Adresi (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC Adresi",
+          "consider_home": "Evde Zaman Aşımını Düşünün (saniye)",
+          "ping_interval": "Ping Aralığı (saniye)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "En azından bir LAN IP veya LAN MAC adresi sağlayın.",
+      "missing_wlan_credentials": "En azından bir WLAN IP veya WLAN MAC adresi sağlayın.",
+      "invalid_mac": "Geçersiz MAC adresi biçimi (örn. AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

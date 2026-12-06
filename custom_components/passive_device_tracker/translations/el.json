@@ -1,0 +1,60 @@
+{
+  "title": "Παθητική συσκευή παρακολούθησης",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Προσθήκη Παθητικής Παρακολούθησης Συσκευών",
+        "description": "Επιλέξτε ένα όνομα συσκευής και τις διεπαφές για παθητική παρακολούθηση για παρουσία στο σπίτι.",
+        "data": {
+          "name": "Όνομα συσκευής",
+          "interfaces": "Διεπαφές"
+        }
+      },
+      "configure": {
+        "title": "Διαμόρφωση διεπαφών",
+        "description": "Δώστε τη διεύθυνση δικτύου ή/και τη διεύθυνση MAC. Για δυναμικό DHCP, μια διεύθυνση MAC θα επιλύσει αυτόματα την τρέχουσα IP.",
+        "data": {
+          "lan_ip": "LAN IP / Όνομα κεντρικού υπολογιστή",
+          "lan_mac": "Διεύθυνση MAC LAN (DHCP)",
+          "wlan_ip": "WLAN IP / Όνομα κεντρικού υπολογιστή",
+          "wlan_mac": "Διεύθυνση MAC WLAN (DHCP)",
+          "bluetooth_mac": "Διεύθυνση MAC Bluetooth",
+          "consider_home": "Σκεφτείτε το Timeout Home (δευτερόλεπτα)",
+          "ping_interval": "Διάστημα ping (δευτερόλεπτα)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Επιλέξτε τουλάχιστον μία διεπαφή.",
+      "missing_lan_credentials": "Παρέχετε τουλάχιστον μια διεύθυνση IP LAN ή διεύθυνση MAC LAN.",
+      "missing_wlan_credentials": "Παρέχετε τουλάχιστον μια διεύθυνση IP WLAN ή WLAN MAC.",
+      "invalid_mac": "Μη έγκυρη μορφή διεύθυνσης MAC (π.χ. AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Αυτή η συσκευή έχει ήδη διαμορφωθεί."
+    },
+    "abort": {
+      "already_configured": "Αυτή η συσκευή έχει ήδη διαμορφωθεί."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Επιλογές παρακολούθησης συσκευής",
+        "description": "Ενημερώστε τις διευθύνσεις δικτύου, τα MAC ή τα χρονικά διαστήματα λήξης για αυτήν τη συσκευή.",
+        "data": {
+          "lan_ip": "LAN IP / Όνομα κεντρικού υπολογιστή",
+          "lan_mac": "Διεύθυνση MAC LAN (DHCP)",
+          "wlan_ip": "WLAN IP / Όνομα κεντρικού υπολογιστή",
+          "wlan_mac": "Διεύθυνση MAC WLAN (DHCP)",
+          "bluetooth_mac": "Διεύθυνση MAC Bluetooth",
+          "consider_home": "Σκεφτείτε το Timeout Home (δευτερόλεπτα)",
+          "ping_interval": "Διάστημα ping (δευτερόλεπτα)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Παρέχετε τουλάχιστον μια διεύθυνση IP LAN ή διεύθυνση MAC LAN.",
+      "missing_wlan_credentials": "Παρέχετε τουλάχιστον μια διεύθυνση IP WLAN ή WLAN MAC.",
+      "invalid_mac": "Μη έγκυρη μορφή διεύθυνσης MAC (π.χ. AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

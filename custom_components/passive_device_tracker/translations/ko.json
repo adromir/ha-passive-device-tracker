@@ -1,0 +1,60 @@
+{
+  "title": "수동 장치 추적기",
+  "config": {
+    "step": {
+      "user": {
+        "title": "수동 장치 추적기 추가",
+        "description": "집에 있는 것을 수동적으로 모니터링하려면 장치 이름과 인터페이스를 선택하세요.",
+        "data": {
+          "name": "장치 이름",
+          "interfaces": "인터페이스"
+        }
+      },
+      "configure": {
+        "title": "인터페이스 구성",
+        "description": "네트워크 주소 및/또는 MAC 주소를 제공하십시오. 동적 DHCP의 경우 MAC 주소가 자동으로 현재 IP를 확인합니다.",
+        "data": {
+          "lan_ip": "LAN IP / 호스트 이름",
+          "lan_mac": "LAN MAC 주소(DHCP)",
+          "wlan_ip": "WLAN IP/호스트 이름",
+          "wlan_mac": "WLAN MAC 주소(DHCP)",
+          "bluetooth_mac": "블루투스 MAC 주소",
+          "consider_home": "홈 시간 초과 고려(초)",
+          "ping_interval": "핑 간격(초)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "인터페이스를 하나 이상 선택하세요.",
+      "missing_lan_credentials": "최소한 LAN IP 또는 LAN MAC 주소를 제공하세요.",
+      "missing_wlan_credentials": "최소한 WLAN IP 또는 WLAN MAC 주소를 제공하세요.",
+      "invalid_mac": "MAC 주소 형식이 잘못되었습니다(예: AA:BB:CC:DD:EE:FF).",
+      "already_configured": "이 장치는 이미 구성되어 있습니다."
+    },
+    "abort": {
+      "already_configured": "이 장치는 이미 구성되어 있습니다."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "장치 추적기 옵션",
+        "description": "이 장치의 네트워크 주소, MAC 또는 시간 초과 간격을 업데이트하세요.",
+        "data": {
+          "lan_ip": "LAN IP / 호스트 이름",
+          "lan_mac": "LAN MAC 주소(DHCP)",
+          "wlan_ip": "WLAN IP/호스트 이름",
+          "wlan_mac": "WLAN MAC 주소(DHCP)",
+          "bluetooth_mac": "블루투스 MAC 주소",
+          "consider_home": "홈 시간 초과 고려(초)",
+          "ping_interval": "핑 간격(초)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "최소한 LAN IP 또는 LAN MAC 주소를 제공하세요.",
+      "missing_wlan_credentials": "최소한 WLAN IP 또는 WLAN MAC 주소를 제공하세요.",
+      "invalid_mac": "MAC 주소 형식이 잘못되었습니다(예: AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

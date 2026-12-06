@@ -1,0 +1,60 @@
+{
+  "title": "Passieve apparaattracker",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Passieve apparaattracker toevoegen",
+        "description": "Kies een apparaatnaam en de interfaces die u passief wilt controleren op aanwezigheid in huis.",
+        "data": {
+          "name": "Apparaatnaam",
+          "interfaces": "Interfaces"
+        }
+      },
+      "configure": {
+        "title": "Interfaces configureren",
+        "description": "Geef het netwerkadres en/of MAC-adres op. Voor dynamische DHCP zal een MAC-adres automatisch het huidige IP-adres omzetten.",
+        "data": {
+          "lan_ip": "LAN IP / Hostnaam",
+          "lan_mac": "LAN MAC-adres (DHCP)",
+          "wlan_ip": "WLAN IP/hostnaam",
+          "wlan_mac": "WLAN MAC-adres (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC-adres",
+          "consider_home": "Overweeg een thuistime-out (seconden)",
+          "ping_interval": "Ping-interval (seconden)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Selecteer ten minste één interface.",
+      "missing_lan_credentials": "Geef minimaal een LAN IP- of LAN MAC-adres op.",
+      "missing_wlan_credentials": "Geef minimaal een WLAN IP- of WLAN MAC-adres op.",
+      "invalid_mac": "Ongeldig MAC-adresformaat (bijvoorbeeld AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Dit apparaat is al geconfigureerd."
+    },
+    "abort": {
+      "already_configured": "Dit apparaat is al geconfigureerd."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opties voor apparaattracker",
+        "description": "Update netwerkadressen, MAC's of time-outintervallen voor dit apparaat.",
+        "data": {
+          "lan_ip": "LAN IP / Hostnaam",
+          "lan_mac": "LAN MAC-adres (DHCP)",
+          "wlan_ip": "WLAN IP/hostnaam",
+          "wlan_mac": "WLAN MAC-adres (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC-adres",
+          "consider_home": "Overweeg een thuistime-out (seconden)",
+          "ping_interval": "Ping-interval (seconden)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Geef minimaal een LAN IP- of LAN MAC-adres op.",
+      "missing_wlan_credentials": "Geef minimaal een WLAN IP- of WLAN MAC-adres op.",
+      "invalid_mac": "Ongeldig MAC-adresformaat (bijvoorbeeld AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

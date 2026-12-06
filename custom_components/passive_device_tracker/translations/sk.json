@@ -1,0 +1,60 @@
+{
+  "title": "Pasívny sledovač zariadení",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Pridajte pasívny sledovač zariadení",
+        "description": "Vyberte názov zariadenia a rozhrania na pasívne monitorovanie prítomnosti v domácnosti.",
+        "data": {
+          "name": "Názov zariadenia",
+          "interfaces": "Rozhrania"
+        }
+      },
+      "configure": {
+        "title": "Konfigurovať rozhrania",
+        "description": "Zadajte sieťovú adresu a/alebo MAC adresu. V prípade dynamického DHCP adresa MAC automaticky vyrieši aktuálnu IP.",
+        "data": {
+          "lan_ip": "LAN IP / názov hostiteľa",
+          "lan_mac": "MAC adresa LAN (DHCP)",
+          "wlan_ip": "WLAN IP / názov hostiteľa",
+          "wlan_mac": "WLAN MAC adresa (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC adresa",
+          "consider_home": "Zvážiť časový limit domova (sekundy)",
+          "ping_interval": "Interval ping (sekundy)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Vyberte aspoň jedno rozhranie.",
+      "missing_lan_credentials": "Uveďte aspoň LAN IP alebo LAN MAC adresu.",
+      "missing_wlan_credentials": "Zadajte aspoň WLAN IP alebo WLAN MAC adresu.",
+      "invalid_mac": "Neplatný formát adresy MAC (napr. AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Toto zariadenie je už nakonfigurované."
+    },
+    "abort": {
+      "already_configured": "Toto zariadenie je už nakonfigurované."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Možnosti sledovania zariadenia",
+        "description": "Aktualizujte sieťové adresy, adresy MAC alebo intervaly časového limitu pre toto zariadenie.",
+        "data": {
+          "lan_ip": "LAN IP / názov hostiteľa",
+          "lan_mac": "MAC adresa LAN (DHCP)",
+          "wlan_ip": "WLAN IP / názov hostiteľa",
+          "wlan_mac": "WLAN MAC adresa (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC adresa",
+          "consider_home": "Zvážiť časový limit domova (sekundy)",
+          "ping_interval": "Interval ping (sekundy)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Uveďte aspoň LAN IP alebo LAN MAC adresu.",
+      "missing_wlan_credentials": "Zadajte aspoň WLAN IP alebo WLAN MAC adresu.",
+      "invalid_mac": "Neplatný formát adresy MAC (napr. AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

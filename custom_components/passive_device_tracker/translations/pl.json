@@ -1,0 +1,60 @@
+{
+  "title": "Pasywne śledzenie urządzeń",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dodaj moduł śledzenia urządzeń pasywnych",
+        "description": "Wybierz nazwę urządzenia i interfejsy, które mają być pasywnie monitorowane pod kątem obecności w domu.",
+        "data": {
+          "name": "Nazwa urządzenia",
+          "interfaces": "Interfejsy"
+        }
+      },
+      "configure": {
+        "title": "Skonfiguruj interfejsy",
+        "description": "Podaj adres sieciowy i/lub adres MAC. W przypadku dynamicznego DHCP adres MAC automatycznie rozpozna bieżący adres IP.",
+        "data": {
+          "lan_ip": "IP sieci LAN / nazwa hosta",
+          "lan_mac": "Adres MAC sieci LAN (DHCP)",
+          "wlan_ip": "IP sieci WLAN / nazwa hosta",
+          "wlan_mac": "Adres MAC sieci WLAN (DHCP)",
+          "bluetooth_mac": "Adres MAC Bluetooth",
+          "consider_home": "Weź pod uwagę przekroczenie limitu czasu w domu (sekundy)",
+          "ping_interval": "Interwał pingowania (sekundy)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Wybierz co najmniej jeden interfejs.",
+      "missing_lan_credentials": "Podaj przynajmniej adres IP sieci LAN lub adres MAC sieci LAN.",
+      "missing_wlan_credentials": "Podaj przynajmniej adres IP sieci WLAN lub adres MAC sieci WLAN.",
+      "invalid_mac": "Nieprawidłowy format adresu MAC (np. AA:BB:CC:DD:EE:FF).",
+      "already_configured": "To urządzenie jest już skonfigurowane."
+    },
+    "abort": {
+      "already_configured": "To urządzenie jest już skonfigurowane."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcje śledzenia urządzenia",
+        "description": "Zaktualizuj adresy sieciowe, adresy MAC lub limity czasu dla tego urządzenia.",
+        "data": {
+          "lan_ip": "IP sieci LAN / nazwa hosta",
+          "lan_mac": "Adres MAC sieci LAN (DHCP)",
+          "wlan_ip": "IP sieci WLAN / nazwa hosta",
+          "wlan_mac": "Adres MAC sieci WLAN (DHCP)",
+          "bluetooth_mac": "Adres MAC Bluetooth",
+          "consider_home": "Weź pod uwagę przekroczenie limitu czasu w domu (sekundy)",
+          "ping_interval": "Interwał pingowania (sekundy)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Podaj przynajmniej adres IP sieci LAN lub adres MAC sieci LAN.",
+      "missing_wlan_credentials": "Podaj przynajmniej adres IP sieci WLAN lub adres MAC sieci WLAN.",
+      "invalid_mac": "Nieprawidłowy format adresu MAC (np. AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

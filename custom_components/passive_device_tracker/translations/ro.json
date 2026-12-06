@@ -1,0 +1,60 @@
+{
+  "title": "Tracker dispozitiv pasiv",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Adăugați dispozitiv de urmărire pasiv",
+        "description": "Alegeți un nume de dispozitiv și interfețele pentru a monitoriza pasiv prezența acasă.",
+        "data": {
+          "name": "Numele dispozitivului",
+          "interfaces": "Interfețe"
+        }
+      },
+      "configure": {
+        "title": "Configurați interfețele",
+        "description": "Furnizați adresa de rețea și/sau adresa MAC. Pentru DHCP dinamic, o adresă MAC va rezolva automat IP-ul curent.",
+        "data": {
+          "lan_ip": "IP LAN / Nume gazdă",
+          "lan_mac": "Adresa MAC LAN (DHCP)",
+          "wlan_ip": "IP WLAN / Nume gazdă",
+          "wlan_mac": "Adresă MAC WLAN (DHCP)",
+          "bluetooth_mac": "Adresa MAC Bluetooth",
+          "consider_home": "Luați în considerare Timeout acasă (secunde)",
+          "ping_interval": "Interval de ping (secunde)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Selectați cel puțin o interfață.",
+      "missing_lan_credentials": "Furnizați cel puțin o adresă IP LAN sau MAC LAN.",
+      "missing_wlan_credentials": "Furnizați cel puțin o adresă WLAN IP sau WLAN MAC.",
+      "invalid_mac": "Format de adresă MAC nevalid (de exemplu, AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Acest dispozitiv este deja configurat."
+    },
+    "abort": {
+      "already_configured": "Acest dispozitiv este deja configurat."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opțiuni de urmărire a dispozitivului",
+        "description": "Actualizați adresele de rețea, MAC-urile sau intervalele de timeout pentru acest dispozitiv.",
+        "data": {
+          "lan_ip": "IP LAN / Nume gazdă",
+          "lan_mac": "Adresa MAC LAN (DHCP)",
+          "wlan_ip": "IP WLAN / Nume gazdă",
+          "wlan_mac": "Adresă MAC WLAN (DHCP)",
+          "bluetooth_mac": "Adresa MAC Bluetooth",
+          "consider_home": "Luați în considerare Timeout acasă (secunde)",
+          "ping_interval": "Interval de ping (secunde)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Furnizați cel puțin o adresă IP LAN sau MAC LAN.",
+      "missing_wlan_credentials": "Furnizați cel puțin o adresă WLAN IP sau WLAN MAC.",
+      "invalid_mac": "Format de adresă MAC nevalid (de exemplu, AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

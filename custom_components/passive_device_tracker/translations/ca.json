@@ -1,0 +1,60 @@
+{
+  "title": "Seguidor passiu de dispositius",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Afegeix un seguiment de dispositius passius",
+        "description": "Trieu un nom de dispositiu i les interfícies per supervisar de manera passiva la presència a casa.",
+        "data": {
+          "name": "Nom del dispositiu",
+          "interfaces": "Interfícies"
+        }
+      },
+      "configure": {
+        "title": "Configura les interfícies",
+        "description": "Proporcioneu l'adreça de xarxa i/o l'adreça MAC. Per a DHCP dinàmic, una adreça MAC resoldrà automàticament la IP actual.",
+        "data": {
+          "lan_ip": "IP LAN / Nom d'amfitrió",
+          "lan_mac": "Adreça MAC de la LAN (DHCP)",
+          "wlan_ip": "IP WLAN / Nom d'amfitrió",
+          "wlan_mac": "Adreça MAC WLAN (DHCP)",
+          "bluetooth_mac": "Adreça MAC de Bluetooth",
+          "consider_home": "Considereu el temps d'espera de casa (segons)",
+          "ping_interval": "Interval de ping (segons)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Seleccioneu almenys una interfície.",
+      "missing_lan_credentials": "Proporcioneu almenys una adreça IP de LAN o MAC de LAN.",
+      "missing_wlan_credentials": "Proporcioneu almenys una adreça IP de WLAN o MAC de WLAN.",
+      "invalid_mac": "Format d'adreça MAC no vàlid (p. ex., AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Aquest dispositiu ja està configurat."
+    },
+    "abort": {
+      "already_configured": "Aquest dispositiu ja està configurat."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcions de seguiment del dispositiu",
+        "description": "Actualitza les adreces de xarxa, els MAC o els intervals de temps d'espera d'aquest dispositiu.",
+        "data": {
+          "lan_ip": "IP LAN / Nom d'amfitrió",
+          "lan_mac": "Adreça MAC de la LAN (DHCP)",
+          "wlan_ip": "IP WLAN / Nom d'amfitrió",
+          "wlan_mac": "Adreça MAC WLAN (DHCP)",
+          "bluetooth_mac": "Adreça MAC de Bluetooth",
+          "consider_home": "Considereu el temps d'espera de casa (segons)",
+          "ping_interval": "Interval de ping (segons)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Proporcioneu almenys una adreça IP de LAN o MAC de LAN.",
+      "missing_wlan_credentials": "Proporcioneu almenys una adreça IP de WLAN o MAC de WLAN.",
+      "invalid_mac": "Format d'adreça MAC no vàlid (p. ex., AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

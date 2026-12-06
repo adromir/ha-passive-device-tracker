@@ -1,0 +1,60 @@
+{
+  "title": "Rastreador pasivo de dispositivos",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Agregar rastreador de dispositivo pasivo",
+        "description": "Elija un nombre de dispositivo y las interfaces para monitorear pasivamente la presencia en el hogar.",
+        "data": {
+          "name": "Nombre del dispositivo",
+          "interfaces": "Interfaces"
+        }
+      },
+      "configure": {
+        "title": "Configurar interfaces",
+        "description": "Proporcione la dirección de red y/o la dirección MAC. Para DHCP dinámico, una dirección MAC resolverá automáticamente la IP actual.",
+        "data": {
+          "lan_ip": "IP de LAN/nombre de host",
+          "lan_mac": "Dirección MAC de LAN (DHCP)",
+          "wlan_ip": "IP WLAN/nombre de host",
+          "wlan_mac": "Dirección MAC de WLAN (DHCP)",
+          "bluetooth_mac": "Dirección MAC de Bluetooth",
+          "consider_home": "Considere el tiempo de espera en casa (segundos)",
+          "ping_interval": "Intervalo de ping (segundos)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Seleccione al menos una interfaz.",
+      "missing_lan_credentials": "Proporcione al menos una dirección IP de LAN o MAC de LAN.",
+      "missing_wlan_credentials": "Proporcione al menos una dirección IP de WLAN o MAC de WLAN.",
+      "invalid_mac": "Formato de dirección MAC no válido (por ejemplo, AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Este dispositivo ya está configurado."
+    },
+    "abort": {
+      "already_configured": "Este dispositivo ya está configurado."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opciones de seguimiento de dispositivos",
+        "description": "Actualice las direcciones de red, MAC o intervalos de tiempo de espera para este dispositivo.",
+        "data": {
+          "lan_ip": "IP de LAN/nombre de host",
+          "lan_mac": "Dirección MAC de LAN (DHCP)",
+          "wlan_ip": "IP WLAN/nombre de host",
+          "wlan_mac": "Dirección MAC de WLAN (DHCP)",
+          "bluetooth_mac": "Dirección MAC de Bluetooth",
+          "consider_home": "Considere el tiempo de espera en casa (segundos)",
+          "ping_interval": "Intervalo de ping (segundos)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Proporcione al menos una dirección IP de LAN o MAC de LAN.",
+      "missing_wlan_credentials": "Proporcione al menos una dirección IP de WLAN o MAC de WLAN.",
+      "invalid_mac": "Formato de dirección MAC no válido (por ejemplo, AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

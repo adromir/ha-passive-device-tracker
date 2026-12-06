@@ -1,0 +1,60 @@
+{
+  "title": "Lorgaire Gléas Éighníomhach",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Cuir Lorgaire Gléas Éighníomhach leis",
+        "description": "Roghnaigh ainm gléas agus na comhéadain chun monatóireacht éighníomhach a dhéanamh le haghaidh láithreacht sa bhaile.",
+        "data": {
+          "name": "Ainm an Ghléis",
+          "interfaces": "Comhéadain"
+        }
+      },
+      "configure": {
+        "title": "Cumraigh Comhéadain",
+        "description": "Tabhair an seoladh líonra agus/nó seoladh MAC. Le haghaidh DHCP dinimiciúil, déanfaidh seoladh MAC an IP reatha a réiteach go huathoibríoch.",
+        "data": {
+          "lan_ip": "LAN IP / Óstainm",
+          "lan_mac": "Seoladh LAN MAC (DHCP)",
+          "wlan_ip": "WLAN IP / Óstainm",
+          "wlan_mac": "Seoladh MAC WLAN (DHCP)",
+          "bluetooth_mac": "Seoladh Bluetooth MAC",
+          "consider_home": "Smaoinigh ar Am istigh Baile (soicindí)",
+          "ping_interval": "Eatramh Ping (soicindí)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Roghnaigh comhéadan amháin ar a laghad.",
+      "missing_lan_credentials": "Tabhair ar a laghad seoladh LAN IP nó LAN MAC.",
+      "missing_wlan_credentials": "Tabhair ar a laghad seoladh IP WLAN nó WLAN MAC.",
+      "invalid_mac": "Formáid seolta MAC neamhbhailí (m.sh. AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Tá an gléas seo cumraithe cheana féin."
+    },
+    "abort": {
+      "already_configured": "Tá an gléas seo cumraithe cheana féin."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Roghanna Lorgaire Gléas",
+        "description": "Nuashonraigh seoltaí líonra, MAC, nó eatraimh am istigh don ghléas seo.",
+        "data": {
+          "lan_ip": "LAN IP / Óstainm",
+          "lan_mac": "Seoladh LAN MAC (DHCP)",
+          "wlan_ip": "WLAN IP / Óstainm",
+          "wlan_mac": "Seoladh MAC WLAN (DHCP)",
+          "bluetooth_mac": "Seoladh Bluetooth MAC",
+          "consider_home": "Smaoinigh ar Am istigh Baile (soicindí)",
+          "ping_interval": "Eatramh Ping (soicindí)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Tabhair ar a laghad seoladh LAN IP nó LAN MAC.",
+      "missing_wlan_credentials": "Tabhair ar a laghad seoladh IP WLAN nó WLAN MAC.",
+      "invalid_mac": "Formáid seolta MAC neamhbhailí (m.sh. AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

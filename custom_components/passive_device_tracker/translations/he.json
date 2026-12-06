@@ -1,0 +1,60 @@
+{
+  "title": "מעקב אחר מכשירים פסיביים",
+  "config": {
+    "step": {
+      "user": {
+        "title": "הוסף מעקב אחר מכשירים פסיביים",
+        "description": "בחר שם מכשיר ואת הממשקים לניטור פסיבי של נוכחות בבית.",
+        "data": {
+          "name": "שם המכשיר",
+          "interfaces": "ממשקים"
+        }
+      },
+      "configure": {
+        "title": "הגדר ממשקים",
+        "description": "ספק את כתובת הרשת ו/או כתובת ה-MAC. עבור DHCP דינמי, כתובת MAC תפתור אוטומטית את ה-IP הנוכחי.",
+        "data": {
+          "lan_ip": "LAN IP / שם מארח",
+          "lan_mac": "כתובת MAC LAN (DHCP)",
+          "wlan_ip": "WLAN IP / שם מארח",
+          "wlan_mac": "כתובת MAC של WLAN (DHCP)",
+          "bluetooth_mac": "כתובת MAC Bluetooth",
+          "consider_home": "שקול פסק זמן בבית (שניות)",
+          "ping_interval": "מרווח פינג (שניות)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "בחר ממשק אחד לפחות.",
+      "missing_lan_credentials": "ספק לפחות כתובת LAN IP או LAN MAC.",
+      "missing_wlan_credentials": "ספק לפחות כתובת WLAN IP או WLAN MAC.",
+      "invalid_mac": "פורמט כתובת MAC לא חוקי (למשל AA:BB:CC:DD:EE:FF).",
+      "already_configured": "מכשיר זה כבר מוגדר."
+    },
+    "abort": {
+      "already_configured": "מכשיר זה כבר מוגדר."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "אפשרויות מעקב אחר מכשירים",
+        "description": "עדכן כתובות רשת, MACs או מרווחי זמן קצוב עבור מכשיר זה.",
+        "data": {
+          "lan_ip": "LAN IP / שם מארח",
+          "lan_mac": "כתובת MAC LAN (DHCP)",
+          "wlan_ip": "WLAN IP / שם מארח",
+          "wlan_mac": "כתובת MAC של WLAN (DHCP)",
+          "bluetooth_mac": "כתובת MAC Bluetooth",
+          "consider_home": "שקול פסק זמן בבית (שניות)",
+          "ping_interval": "מרווח פינג (שניות)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "ספק לפחות כתובת LAN IP או LAN MAC.",
+      "missing_wlan_credentials": "ספק לפחות כתובת WLAN IP או WLAN MAC.",
+      "invalid_mac": "פורמט כתובת MAC לא חוקי (למשל AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

@@ -48,6 +48,8 @@ class TestDeviceTracker(unittest.IsolatedAsyncioTestCase):
 
     def test_initial_state(self):
         """Test initial disconnected state."""
+        self.assertEqual(self.entity.unique_id, "test_entry_456_tracker")
+        self.assertEqual(self.entity.device_info, {"identifiers": {(DOMAIN, "test_entry_456")}})
         self.assertFalse(self.entity.is_connected)
         self.assertEqual(self.entity.state, "not_home")
         self.assertIsNone(self.entity.extra_state_attributes.get("last_seen_by"))

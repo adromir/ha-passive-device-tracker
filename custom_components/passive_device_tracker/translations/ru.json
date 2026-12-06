@@ -1,0 +1,60 @@
+{
+  "title": "Пассивный трекер устройств",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Добавить пассивный трекер устройств",
+        "description": "Выберите имя устройства и интерфейсы для пассивного мониторинга присутствия дома.",
+        "data": {
+          "name": "Имя устройства",
+          "interfaces": "Интерфейсы"
+        }
+      },
+      "configure": {
+        "title": "Настройка интерфейсов",
+        "description": "Укажите сетевой адрес и/или MAC-адрес. Для динамического DHCP MAC-адрес автоматически определит текущий IP-адрес.",
+        "data": {
+          "lan_ip": "IP-адрес локальной сети / имя хоста",
+          "lan_mac": "MAC-адрес локальной сети (DHCP)",
+          "wlan_ip": "WLAN IP/имя хоста",
+          "wlan_mac": "MAC-адрес WLAN (DHCP)",
+          "bluetooth_mac": "MAC-адрес Bluetooth",
+          "consider_home": "Учитывайте тайм-аут дома (секунды)",
+          "ping_interval": "Интервал пинга (секунды)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Выберите хотя бы один интерфейс.",
+      "missing_lan_credentials": "Укажите хотя бы IP-адрес локальной сети или MAC-адрес локальной сети.",
+      "missing_wlan_credentials": "Укажите как минимум IP-адрес или MAC-адрес WLAN.",
+      "invalid_mac": "Неверный формат MAC-адреса (например, AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Это устройство уже настроено."
+    },
+    "abort": {
+      "already_configured": "Это устройство уже настроено."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Параметры отслеживания устройств",
+        "description": "Обновите сетевые адреса, MAC-адреса или интервалы ожидания для этого устройства.",
+        "data": {
+          "lan_ip": "IP-адрес локальной сети / имя хоста",
+          "lan_mac": "MAC-адрес локальной сети (DHCP)",
+          "wlan_ip": "WLAN IP/имя хоста",
+          "wlan_mac": "MAC-адрес WLAN (DHCP)",
+          "bluetooth_mac": "MAC-адрес Bluetooth",
+          "consider_home": "Учитывайте тайм-аут дома (секунды)",
+          "ping_interval": "Интервал пинга (секунды)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Укажите хотя бы IP-адрес локальной сети или MAC-адрес локальной сети.",
+      "missing_wlan_credentials": "Укажите как минимум IP-адрес или MAC-адрес WLAN.",
+      "invalid_mac": "Неверный формат MAC-адреса (например, AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

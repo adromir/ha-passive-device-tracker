@@ -1,0 +1,60 @@
+{
+  "title": "جهاز تعقب سلبي",
+  "config": {
+    "step": {
+      "user": {
+        "title": "إضافة جهاز تعقب سلبي",
+        "description": "اختر اسم الجهاز والواجهات لمراقبة التواجد في المنزل بشكل سلبي.",
+        "data": {
+          "name": "اسم الجهاز",
+          "interfaces": "واجهات"
+        }
+      },
+      "configure": {
+        "title": "تكوين الواجهات",
+        "description": "قم بتوفير عنوان الشبكة و/أو عنوان MAC. بالنسبة إلى DHCP الديناميكي، سيقوم عنوان MAC تلقائيًا بحل عنوان IP الحالي.",
+        "data": {
+          "lan_ip": "LAN IP / اسم المضيف",
+          "lan_mac": "عنوان MAC للشبكة المحلية (DHCP)",
+          "wlan_ip": "WLAN IP / اسم المضيف",
+          "wlan_mac": "عنوان MAC لشبكة WLAN (DHCP)",
+          "bluetooth_mac": "عنوان MAC الخاص بالبلوتوث",
+          "consider_home": "خذ بعين الاعتبار مهلة المنزل (بالثواني)",
+          "ping_interval": "الفاصل الزمني بينج (ثواني)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "حدد واجهة واحدة على الأقل.",
+      "missing_lan_credentials": "قم بتوفير عنوان IP لشبكة LAN أو عنوان MAC لشبكة LAN على الأقل.",
+      "missing_wlan_credentials": "قم بتوفير عنوان WLAN IP أو WLAN MAC على الأقل.",
+      "invalid_mac": "تنسيق عنوان MAC غير صالح (مثل AA:BB:CC:DD:EE:FF).",
+      "already_configured": "تم تكوين هذا الجهاز بالفعل."
+    },
+    "abort": {
+      "already_configured": "تم تكوين هذا الجهاز بالفعل."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "خيارات تعقب الجهاز",
+        "description": "قم بتحديث عناوين الشبكة أو أجهزة MAC أو فترات المهلة لهذا الجهاز.",
+        "data": {
+          "lan_ip": "LAN IP / اسم المضيف",
+          "lan_mac": "عنوان MAC للشبكة المحلية (DHCP)",
+          "wlan_ip": "WLAN IP / اسم المضيف",
+          "wlan_mac": "عنوان MAC لشبكة WLAN (DHCP)",
+          "bluetooth_mac": "عنوان MAC الخاص بالبلوتوث",
+          "consider_home": "خذ بعين الاعتبار مهلة المنزل (بالثواني)",
+          "ping_interval": "الفاصل الزمني بينج (ثواني)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "قم بتوفير عنوان IP لشبكة LAN أو عنوان MAC لشبكة LAN على الأقل.",
+      "missing_wlan_credentials": "قم بتوفير عنوان WLAN IP أو WLAN MAC على الأقل.",
+      "invalid_mac": "تنسيق عنوان MAC غير صالح (مثل AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

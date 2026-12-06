@@ -1,0 +1,60 @@
+{
+  "title": "ردیاب غیرفعال دستگاه",
+  "config": {
+    "step": {
+      "user": {
+        "title": "ردیاب دستگاه غیرفعال را اضافه کنید",
+        "description": "نام دستگاه و رابط‌هایی را برای نظارت غیرفعال برای حضور در خانه انتخاب کنید.",
+        "data": {
+          "name": "نام دستگاه",
+          "interfaces": "رابط ها"
+        }
+      },
+      "configure": {
+        "title": "پیکربندی رابط ها",
+        "description": "آدرس شبکه و/یا آدرس MAC را ارائه دهید. برای DHCP پویا، یک آدرس MAC به طور خودکار IP فعلی را حل می کند.",
+        "data": {
+          "lan_ip": "LAN IP / نام میزبان",
+          "lan_mac": "آدرس LAN MAC (DHCP)",
+          "wlan_ip": "WLAN IP / نام میزبان",
+          "wlan_mac": "آدرس WLAN MAC (DHCP)",
+          "bluetooth_mac": "آدرس مک بلوتوث",
+          "consider_home": "مهلت زمانی خانه (ثانیه) را در نظر بگیرید",
+          "ping_interval": "فاصله پینگ (ثانیه)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "حداقل یک رابط را انتخاب کنید.",
+      "missing_lan_credentials": "حداقل یک LAN IP یا آدرس MAC LAN ارائه دهید.",
+      "missing_wlan_credentials": "حداقل یک آدرس WLAN IP یا WLAN MAC را ارائه دهید.",
+      "invalid_mac": "قالب آدرس MAC نامعتبر است (به عنوان مثال AA:BB:CC:DD:EE:FF).",
+      "already_configured": "این دستگاه قبلاً پیکربندی شده است."
+    },
+    "abort": {
+      "already_configured": "این دستگاه قبلاً پیکربندی شده است."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "گزینه های ردیاب دستگاه",
+        "description": "آدرس‌های شبکه، MAC، یا فواصل زمانی را برای این دستگاه به‌روزرسانی کنید.",
+        "data": {
+          "lan_ip": "LAN IP / نام میزبان",
+          "lan_mac": "آدرس LAN MAC (DHCP)",
+          "wlan_ip": "WLAN IP / نام میزبان",
+          "wlan_mac": "آدرس WLAN MAC (DHCP)",
+          "bluetooth_mac": "آدرس مک بلوتوث",
+          "consider_home": "مهلت زمانی خانه (ثانیه) را در نظر بگیرید",
+          "ping_interval": "فاصله پینگ (ثانیه)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "حداقل یک LAN IP یا آدرس MAC LAN ارائه دهید.",
+      "missing_wlan_credentials": "حداقل یک آدرس WLAN IP یا WLAN MAC را ارائه دهید.",
+      "invalid_mac": "قالب آدرس MAC نامعتبر است (به عنوان مثال AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

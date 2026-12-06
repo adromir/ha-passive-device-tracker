@@ -1,0 +1,60 @@
+{
+  "title": "ตัวติดตามอุปกรณ์แบบพาสซีฟ",
+  "config": {
+    "step": {
+      "user": {
+        "title": "เพิ่มตัวติดตามอุปกรณ์แบบพาสซีฟ",
+        "description": "เลือกชื่ออุปกรณ์และอินเทอร์เฟซเพื่อตรวจสอบสถานะในบ้านแบบพาสซีฟ",
+        "data": {
+          "name": "ชื่ออุปกรณ์",
+          "interfaces": "อินเทอร์เฟซ"
+        }
+      },
+      "configure": {
+        "title": "กำหนดค่าอินเทอร์เฟซ",
+        "description": "ระบุที่อยู่เครือข่ายและ/หรือที่อยู่ MAC สำหรับ DHCP แบบไดนามิก ที่อยู่ MAC จะแก้ไข IP ปัจจุบันโดยอัตโนมัติ",
+        "data": {
+          "lan_ip": "LAN IP / ชื่อโฮสต์",
+          "lan_mac": "ที่อยู่ MAC LAN (DHCP)",
+          "wlan_ip": "WLAN IP / ชื่อโฮสต์",
+          "wlan_mac": "ที่อยู่ MAC WLAN (DHCP)",
+          "bluetooth_mac": "ที่อยู่ MAC บลูทูธ",
+          "consider_home": "พิจารณาการหมดเวลาที่บ้าน (วินาที)",
+          "ping_interval": "ช่วงเวลาปิง (วินาที)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "เลือกอย่างน้อยหนึ่งอินเทอร์เฟซ",
+      "missing_lan_credentials": "ระบุที่อยู่ LAN IP หรือ LAN MAC เป็นอย่างน้อย",
+      "missing_wlan_credentials": "ระบุที่อยู่ WLAN IP หรือ WLAN MAC เป็นอย่างน้อย",
+      "invalid_mac": "รูปแบบที่อยู่ MAC ไม่ถูกต้อง (เช่น AA:BB:CC:DD:EE:FF)",
+      "already_configured": "อุปกรณ์นี้ได้รับการกำหนดค่าแล้ว"
+    },
+    "abort": {
+      "already_configured": "อุปกรณ์นี้ได้รับการกำหนดค่าแล้ว"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "ตัวเลือกตัวติดตามอุปกรณ์",
+        "description": "อัปเดตที่อยู่เครือข่าย, MAC หรือช่วงเวลาหมดเวลาสำหรับอุปกรณ์นี้",
+        "data": {
+          "lan_ip": "LAN IP / ชื่อโฮสต์",
+          "lan_mac": "ที่อยู่ MAC LAN (DHCP)",
+          "wlan_ip": "WLAN IP / ชื่อโฮสต์",
+          "wlan_mac": "ที่อยู่ MAC WLAN (DHCP)",
+          "bluetooth_mac": "ที่อยู่ MAC บลูทูธ",
+          "consider_home": "พิจารณาการหมดเวลาที่บ้าน (วินาที)",
+          "ping_interval": "ช่วงเวลาปิง (วินาที)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "ระบุที่อยู่ LAN IP หรือ LAN MAC เป็นอย่างน้อย",
+      "missing_wlan_credentials": "ระบุที่อยู่ WLAN IP หรือ WLAN MAC เป็นอย่างน้อย",
+      "invalid_mac": "รูปแบบที่อยู่ MAC ไม่ถูกต้อง (เช่น AA:BB:CC:DD:EE:FF)"
+    }
+  }
+}

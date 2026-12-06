@@ -1,0 +1,60 @@
+{
+  "title": "Passzív eszközkövető",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Passzív eszközkövető hozzáadása",
+        "description": "Válassza ki az eszköz nevét és az interfészeket az otthoni jelenlét passzív figyeléséhez.",
+        "data": {
+          "name": "Eszköz neve",
+          "interfaces": "Interfészek"
+        }
+      },
+      "configure": {
+        "title": "Interfészek konfigurálása",
+        "description": "Adja meg a hálózati címet és/vagy a MAC-címet. Dinamikus DHCP esetén a MAC-cím automatikusan feloldja az aktuális IP-címet.",
+        "data": {
+          "lan_ip": "LAN IP / Hostnév",
+          "lan_mac": "LAN MAC-cím (DHCP)",
+          "wlan_ip": "WLAN IP / Hostnév",
+          "wlan_mac": "WLAN MAC-cím (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC-cím",
+          "consider_home": "Vegye figyelembe az otthoni időtúllépést (másodpercben)",
+          "ping_interval": "Ping intervallum (másodperc)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Válasszon ki legalább egy interfészt.",
+      "missing_lan_credentials": "Adjon meg legalább egy LAN IP-címet vagy LAN MAC-címet.",
+      "missing_wlan_credentials": "Adjon meg legalább egy WLAN IP- vagy WLAN MAC-címet.",
+      "invalid_mac": "Érvénytelen MAC-címformátum (pl. AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Ez az eszköz már konfigurálva van."
+    },
+    "abort": {
+      "already_configured": "Ez az eszköz már konfigurálva van."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Az eszközkövető beállításai",
+        "description": "Frissítse az eszköz hálózati címeit, MAC-címeit vagy időtúllépési időközeit.",
+        "data": {
+          "lan_ip": "LAN IP / Hostnév",
+          "lan_mac": "LAN MAC-cím (DHCP)",
+          "wlan_ip": "WLAN IP / Hostnév",
+          "wlan_mac": "WLAN MAC-cím (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC-cím",
+          "consider_home": "Vegye figyelembe az otthoni időtúllépést (másodpercben)",
+          "ping_interval": "Ping intervallum (másodperc)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Adjon meg legalább egy LAN IP-címet vagy LAN MAC-címet.",
+      "missing_wlan_credentials": "Adjon meg legalább egy WLAN IP- vagy WLAN MAC-címet.",
+      "invalid_mac": "Érvénytelen MAC-címformátum (pl. AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

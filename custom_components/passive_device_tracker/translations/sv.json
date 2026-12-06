@@ -1,0 +1,60 @@
+{
+  "title": "Passiv enhetsspårare",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Lägg till passiv enhetsspårare",
+        "description": "Välj ett enhetsnamn och gränssnitten för att passivt övervaka för närvaro i hemmet.",
+        "data": {
+          "name": "Enhetens namn",
+          "interfaces": "Gränssnitt"
+        }
+      },
+      "configure": {
+        "title": "Konfigurera gränssnitt",
+        "description": "Ange nätverksadress och/eller MAC-adress. För dynamisk DHCP kommer en MAC-adress automatiskt att lösa den aktuella IP-adressen.",
+        "data": {
+          "lan_ip": "LAN IP/värdnamn",
+          "lan_mac": "LAN MAC-adress (DHCP)",
+          "wlan_ip": "WLAN IP/värdnamn",
+          "wlan_mac": "WLAN MAC-adress (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC-adress",
+          "consider_home": "Tänk på hemtimeout (sekunder)",
+          "ping_interval": "Pingintervall (sekunder)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Välj minst ett gränssnitt.",
+      "missing_lan_credentials": "Ange åtminstone en LAN IP- eller LAN MAC-adress.",
+      "missing_wlan_credentials": "Ange åtminstone en WLAN IP- eller WLAN MAC-adress.",
+      "invalid_mac": "Ogiltigt MAC-adressformat (t.ex. AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Den här enheten är redan konfigurerad."
+    },
+    "abort": {
+      "already_configured": "Den här enheten är redan konfigurerad."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Alternativ för enhetsspårning",
+        "description": "Uppdatera nätverksadresser, MAC:er eller timeoutintervall för den här enheten.",
+        "data": {
+          "lan_ip": "LAN IP/värdnamn",
+          "lan_mac": "LAN MAC-adress (DHCP)",
+          "wlan_ip": "WLAN IP/värdnamn",
+          "wlan_mac": "WLAN MAC-adress (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC-adress",
+          "consider_home": "Tänk på hemtimeout (sekunder)",
+          "ping_interval": "Pingintervall (sekunder)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Ange åtminstone en LAN IP- eller LAN MAC-adress.",
+      "missing_wlan_credentials": "Ange åtminstone en WLAN IP- eller WLAN MAC-adress.",
+      "invalid_mac": "Ogiltigt MAC-adressformat (t.ex. AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "title": "პასიური მოწყობილობის ტრეკერი",
+  "config": {
+    "step": {
+      "user": {
+        "title": "დაამატეთ პასიური მოწყობილობის ტრეკერი",
+        "description": "აირჩიეთ მოწყობილობის სახელი და ინტერფეისები სახლში ყოფნის პასიურად მონიტორინგისთვის.",
+        "data": {
+          "name": "მოწყობილობის სახელი",
+          "interfaces": "ინტერფეისები"
+        }
+      },
+      "configure": {
+        "title": "ინტერფეისების კონფიგურაცია",
+        "description": "მიუთითეთ ქსელის მისამართი და/ან MAC მისამართი. დინამიური DHCP-სთვის, MAC მისამართი ავტომატურად გადაწყვეტს მიმდინარე IP-ს.",
+        "data": {
+          "lan_ip": "LAN IP / ჰოსტის სახელი",
+          "lan_mac": "LAN MAC მისამართი (DHCP)",
+          "wlan_ip": "WLAN IP / ჰოსტის სახელი",
+          "wlan_mac": "WLAN MAC მისამართი (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC მისამართი",
+          "consider_home": "იფიქრეთ სახლის დროის ამოწურვაზე (წამები)",
+          "ping_interval": "პინგის ინტერვალი (წამი)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "აირჩიეთ მინიმუმ ერთი ინტერფეისი.",
+      "missing_lan_credentials": "მიუთითეთ მინიმუმ LAN IP ან LAN MAC მისამართი.",
+      "missing_wlan_credentials": "მიუთითეთ მინიმუმ WLAN IP ან WLAN MAC მისამართი.",
+      "invalid_mac": "MAC მისამართის ფორმატი არასწორია (მაგ. AA:BB:CC:DD:EE:FF).",
+      "already_configured": "ეს მოწყობილობა უკვე კონფიგურირებულია."
+    },
+    "abort": {
+      "already_configured": "ეს მოწყობილობა უკვე კონფიგურირებულია."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "მოწყობილობის თვალთვალის პარამეტრები",
+        "description": "განაახლეთ ქსელის მისამართები, MAC-ები ან დროის ამოწურვის ინტერვალები ამ მოწყობილობისთვის.",
+        "data": {
+          "lan_ip": "LAN IP / ჰოსტის სახელი",
+          "lan_mac": "LAN MAC მისამართი (DHCP)",
+          "wlan_ip": "WLAN IP / ჰოსტის სახელი",
+          "wlan_mac": "WLAN MAC მისამართი (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC მისამართი",
+          "consider_home": "იფიქრეთ სახლის დროის ამოწურვაზე (წამები)",
+          "ping_interval": "პინგის ინტერვალი (წამი)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "მიუთითეთ მინიმუმ LAN IP ან LAN MAC მისამართი.",
+      "missing_wlan_credentials": "მიუთითეთ მინიმუმ WLAN IP ან WLAN MAC მისამართი.",
+      "invalid_mac": "MAC მისამართის ფორმატი არასწორია (მაგ. AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

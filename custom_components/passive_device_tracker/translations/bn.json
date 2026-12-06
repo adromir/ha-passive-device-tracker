@@ -1,0 +1,60 @@
+{
+  "title": "প্যাসিভ ডিভাইস ট্র্যাকার",
+  "config": {
+    "step": {
+      "user": {
+        "title": "প্যাসিভ ডিভাইস ট্র্যাকার যোগ করুন",
+        "description": "বাড়িতে উপস্থিতির জন্য প্যাসিভভাবে নিরীক্ষণ করার জন্য একটি ডিভাইসের নাম এবং ইন্টারফেসগুলি চয়ন করুন৷",
+        "data": {
+          "name": "ডিভাইসের নাম",
+          "interfaces": "ইন্টারফেস"
+        }
+      },
+      "configure": {
+        "title": "ইন্টারফেস কনফিগার করুন",
+        "description": "নেটওয়ার্ক ঠিকানা এবং/অথবা MAC ঠিকানা প্রদান করুন। গতিশীল DHCP-এর জন্য, একটি MAC ঠিকানা স্বয়ংক্রিয়ভাবে বর্তমান আইপি সমাধান করবে।",
+        "data": {
+          "lan_ip": "LAN আইপি / হোস্টনাম",
+          "lan_mac": "LAN MAC ঠিকানা (DHCP)",
+          "wlan_ip": "WLAN আইপি / হোস্টনাম",
+          "wlan_mac": "WLAN MAC ঠিকানা (DHCP)",
+          "bluetooth_mac": "ব্লুটুথ MAC ঠিকানা",
+          "consider_home": "হোম টাইমআউট বিবেচনা করুন (সেকেন্ড)",
+          "ping_interval": "পিং ব্যবধান (সেকেন্ড)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "অন্তত একটি ইন্টারফেস নির্বাচন করুন.",
+      "missing_lan_credentials": "কমপক্ষে একটি LAN IP বা LAN MAC ঠিকানা প্রদান করুন৷",
+      "missing_wlan_credentials": "কমপক্ষে একটি WLAN IP বা WLAN MAC ঠিকানা প্রদান করুন।",
+      "invalid_mac": "অবৈধ MAC ঠিকানা বিন্যাস (যেমন AA:BB:CC:DD:EE:FF)।",
+      "already_configured": "এই ডিভাইসটি ইতিমধ্যেই কনফিগার করা আছে।"
+    },
+    "abort": {
+      "already_configured": "এই ডিভাইসটি ইতিমধ্যেই কনফিগার করা আছে।"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "ডিভাইস ট্র্যাকার বিকল্প",
+        "description": "এই ডিভাইসের জন্য নেটওয়ার্ক ঠিকানা, MAC, বা টাইমআউট ব্যবধান আপডেট করুন।",
+        "data": {
+          "lan_ip": "LAN আইপি / হোস্টনাম",
+          "lan_mac": "LAN MAC ঠিকানা (DHCP)",
+          "wlan_ip": "WLAN আইপি / হোস্টনাম",
+          "wlan_mac": "WLAN MAC ঠিকানা (DHCP)",
+          "bluetooth_mac": "ব্লুটুথ MAC ঠিকানা",
+          "consider_home": "হোম টাইমআউট বিবেচনা করুন (সেকেন্ড)",
+          "ping_interval": "পিং ব্যবধান (সেকেন্ড)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "কমপক্ষে একটি LAN IP বা LAN MAC ঠিকানা প্রদান করুন৷",
+      "missing_wlan_credentials": "কমপক্ষে একটি WLAN IP বা WLAN MAC ঠিকানা প্রদান করুন।",
+      "invalid_mac": "অবৈধ MAC ঠিকানা বিন্যাস (যেমন AA:BB:CC:DD:EE:FF)।"
+    }
+  }
+}

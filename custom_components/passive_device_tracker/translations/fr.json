@@ -1,0 +1,60 @@
+{
+  "title": "Suivi des appareils passifs",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ajouter un suivi de périphérique passif",
+        "description": "Choisissez un nom d'appareil et les interfaces pour surveiller passivement la présence à domicile.",
+        "data": {
+          "name": "Nom de l'appareil",
+          "interfaces": "Interfaces"
+        }
+      },
+      "configure": {
+        "title": "Configurer les interfaces",
+        "description": "Fournissez l'adresse réseau et/ou l'adresse MAC. Pour le DHCP dynamique, une adresse MAC résoudra automatiquement l'adresse IP actuelle.",
+        "data": {
+          "lan_ip": "IP du réseau local/nom d'hôte",
+          "lan_mac": "Adresse MAC du réseau local (DHCP)",
+          "wlan_ip": "IP WLAN / Nom d'hôte",
+          "wlan_mac": "Adresse MAC WLAN (DHCP)",
+          "bluetooth_mac": "Adresse MAC Bluetooth",
+          "consider_home": "Tenir compte du délai d'attente à domicile (secondes)",
+          "ping_interval": "Intervalle de ping (secondes)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Sélectionnez au moins une interface.",
+      "missing_lan_credentials": "Fournissez au moins une adresse IP LAN ou MAC LAN.",
+      "missing_wlan_credentials": "Fournissez au moins une adresse IP WLAN ou MAC WLAN.",
+      "invalid_mac": "Format d'adresse MAC invalide (par exemple AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Cet appareil est déjà configuré."
+    },
+    "abort": {
+      "already_configured": "Cet appareil est déjà configuré."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options de suivi des appareils",
+        "description": "Mettez à jour les adresses réseau, les MAC ou les intervalles d'expiration pour cet appareil.",
+        "data": {
+          "lan_ip": "IP du réseau local/nom d'hôte",
+          "lan_mac": "Adresse MAC du réseau local (DHCP)",
+          "wlan_ip": "IP WLAN / Nom d'hôte",
+          "wlan_mac": "Adresse MAC WLAN (DHCP)",
+          "bluetooth_mac": "Adresse MAC Bluetooth",
+          "consider_home": "Tenir compte du délai d'attente à domicile (secondes)",
+          "ping_interval": "Intervalle de ping (secondes)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Fournissez au moins une adresse IP LAN ou MAC LAN.",
+      "missing_wlan_credentials": "Fournissez au moins une adresse IP WLAN ou MAC WLAN.",
+      "invalid_mac": "Format d'adresse MAC invalide (par exemple AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

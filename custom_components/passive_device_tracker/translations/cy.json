@@ -1,0 +1,60 @@
+{
+  "title": "Traciwr Dyfais Goddefol",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ychwanegu Traciwr Dyfais Goddefol",
+        "description": "Dewiswch enw dyfais a'r rhyngwynebau i fonitro presenoldeb cartref yn oddefol.",
+        "data": {
+          "name": "Enw Dyfais",
+          "interfaces": "Rhyngwynebau"
+        }
+      },
+      "configure": {
+        "title": "Ffurfweddu Rhyngwynebau",
+        "description": "Rhowch y cyfeiriad rhwydwaith a/neu gyfeiriad MAC. Ar gyfer DHCP deinamig, bydd cyfeiriad MAC yn datrys yr IP cyfredol yn awtomatig.",
+        "data": {
+          "lan_ip": "IP LAN / Enw gwesteiwr",
+          "lan_mac": "Cyfeiriad LAN MAC (DHCP)",
+          "wlan_ip": "IP WLAN / Enw gwesteiwr",
+          "wlan_mac": "Cyfeiriad MAC WLAN (DHCP)",
+          "bluetooth_mac": "Cyfeiriad MAC Bluetooth",
+          "consider_home": "Ystyried Goramser Gartref (eiliadau)",
+          "ping_interval": "Cyfnod Ping (eiliadau)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Dewiswch o leiaf un rhyngwyneb.",
+      "missing_lan_credentials": "Darparwch o leiaf gyfeiriad IP LAN neu LAN MAC.",
+      "missing_wlan_credentials": "Darparwch o leiaf gyfeiriad IP WLAN neu WLAN MAC.",
+      "invalid_mac": "Fformat cyfeiriad MAC annilys (e.e. AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Mae'r ddyfais hon eisoes wedi'i ffurfweddu."
+    },
+    "abort": {
+      "already_configured": "Mae'r ddyfais hon eisoes wedi'i ffurfweddu."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opsiynau Traciwr Dyfais",
+        "description": "Diweddaru cyfeiriadau rhwydwaith, MACs, neu gyfnodau terfyn amser ar gyfer y ddyfais hon.",
+        "data": {
+          "lan_ip": "IP LAN / Enw gwesteiwr",
+          "lan_mac": "Cyfeiriad LAN MAC (DHCP)",
+          "wlan_ip": "IP WLAN / Enw gwesteiwr",
+          "wlan_mac": "Cyfeiriad MAC WLAN (DHCP)",
+          "bluetooth_mac": "Cyfeiriad MAC Bluetooth",
+          "consider_home": "Ystyried Goramser Gartref (eiliadau)",
+          "ping_interval": "Cyfnod Ping (eiliadau)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Darparwch o leiaf gyfeiriad IP LAN neu LAN MAC.",
+      "missing_wlan_credentials": "Darparwch o leiaf gyfeiriad IP WLAN neu WLAN MAC.",
+      "invalid_mac": "Fformat cyfeiriad MAC annilys (e.e. AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

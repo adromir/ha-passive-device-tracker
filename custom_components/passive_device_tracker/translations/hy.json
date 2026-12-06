@@ -1,0 +1,60 @@
+{
+  "title": "Պասիվ սարքի հետագծում",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ավելացնել պասիվ սարքի հետագծիչ",
+        "description": "Ընտրեք սարքի անունը և ինտերֆեյսները՝ տան ներկայությունը պասիվորեն վերահսկելու համար:",
+        "data": {
+          "name": "Սարքի անվանումը",
+          "interfaces": "Ինտերֆեյսեր"
+        }
+      },
+      "configure": {
+        "title": "Կարգավորել միջերեսները",
+        "description": "Տրամադրեք ցանցի հասցեն և/կամ MAC հասցեն: Դինամիկ DHCP-ի համար MAC հասցեն ավտոմատ կերպով կլուծի ընթացիկ IP-ն:",
+        "data": {
+          "lan_ip": "LAN IP / Հոսթի անուն",
+          "lan_mac": "LAN MAC հասցե (DHCP)",
+          "wlan_ip": "WLAN IP / Հոսթի անուն",
+          "wlan_mac": "WLAN MAC հասցե (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC հասցե",
+          "consider_home": "Դիտարկենք «Տան» ժամանակի ավարտը (վայրկյաններ)",
+          "ping_interval": "Ping ինտերվալ (վայրկյան)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Ընտրեք առնվազն մեկ ինտերֆեյս:",
+      "missing_lan_credentials": "Տրամադրեք առնվազն LAN IP կամ LAN MAC հասցե:",
+      "missing_wlan_credentials": "Տրամադրեք առնվազն WLAN IP կամ WLAN MAC հասցե:",
+      "invalid_mac": "MAC հասցեի անվավեր ձևաչափ (օրինակ՝ AA:BB:CC:DD:EE:FF):",
+      "already_configured": "Այս սարքն արդեն կազմաձևված է:"
+    },
+    "abort": {
+      "already_configured": "Այս սարքն արդեն կազմաձևված է:"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Սարքի հետագծման ընտրանքներ",
+        "description": "Թարմացրեք ցանցի հասցեները, MAC-ները կամ ժամանակի ընդմիջումները այս սարքի համար:",
+        "data": {
+          "lan_ip": "LAN IP / Հոսթի անուն",
+          "lan_mac": "LAN MAC հասցե (DHCP)",
+          "wlan_ip": "WLAN IP / Հոսթի անուն",
+          "wlan_mac": "WLAN MAC հասցե (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC հասցե",
+          "consider_home": "Դիտարկենք «Տան» ժամանակի ավարտը (վայրկյաններ)",
+          "ping_interval": "Ping ինտերվալ (վայրկյան)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Տրամադրեք առնվազն LAN IP կամ LAN MAC հասցե:",
+      "missing_wlan_credentials": "Տրամադրեք առնվազն WLAN IP կամ WLAN MAC հասցե:",
+      "invalid_mac": "MAC հասցեի անվավեր ձևաչափ (օրինակ՝ AA:BB:CC:DD:EE:FF):"
+    }
+  }
+}

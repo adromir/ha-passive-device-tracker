@@ -1,0 +1,60 @@
+{
+  "title": "パッシブデバイストラッカー",
+  "config": {
+    "step": {
+      "user": {
+        "title": "パッシブデバイストラッカーの追加",
+        "description": "ホーム プレゼンスを受動的に監視するデバイス名とインターフェイスを選択します。",
+        "data": {
+          "name": "デバイス名",
+          "interfaces": "インターフェース"
+        }
+      },
+      "configure": {
+        "title": "インターフェースの構成",
+        "description": "ネットワーク アドレスや MAC アドレスを入力します。動的 DHCP の場合、MAC アドレスは現在の IP を自動的に解決します。",
+        "data": {
+          "lan_ip": "LAN IP / ホスト名",
+          "lan_mac": "LAN MAC アドレス (DHCP)",
+          "wlan_ip": "WLAN IP / ホスト名",
+          "wlan_mac": "無線LAN MACアドレス（DHCP）",
+          "bluetooth_mac": "Bluetooth MAC アドレス",
+          "consider_home": "ホームタイムアウト(秒)を考慮する",
+          "ping_interval": "Ping間隔(秒)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "少なくとも 1 つのインターフェイスを選択します。",
+      "missing_lan_credentials": "少なくとも LAN IP アドレスまたは LAN MAC アドレスを指定します。",
+      "missing_wlan_credentials": "少なくとも WLAN IP アドレスまたは WLAN MAC アドレスを指定します。",
+      "invalid_mac": "無効な MAC アドレス形式 (例: AA:BB:CC:DD:EE:FF)。",
+      "already_configured": "このデバイスはすでに構成されています。"
+    },
+    "abort": {
+      "already_configured": "このデバイスはすでに構成されています。"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "デバイストラッカーのオプション",
+        "description": "このデバイスのネットワーク アドレス、MAC、またはタイムアウト間隔を更新します。",
+        "data": {
+          "lan_ip": "LAN IP / ホスト名",
+          "lan_mac": "LAN MAC アドレス (DHCP)",
+          "wlan_ip": "WLAN IP / ホスト名",
+          "wlan_mac": "無線LAN MACアドレス（DHCP）",
+          "bluetooth_mac": "Bluetooth MAC アドレス",
+          "consider_home": "ホームタイムアウト(秒)を考慮する",
+          "ping_interval": "Ping間隔(秒)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "少なくとも LAN IP アドレスまたは LAN MAC アドレスを指定します。",
+      "missing_wlan_credentials": "少なくとも WLAN IP アドレスまたは WLAN MAC アドレスを指定します。",
+      "invalid_mac": "無効な MAC アドレス形式 (例: AA:BB:CC:DD:EE:FF)。"
+    }
+  }
+}

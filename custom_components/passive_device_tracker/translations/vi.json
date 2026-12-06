@@ -1,0 +1,60 @@
+{
+  "title": "Trình theo dõi thiết bị thụ động",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Thêm trình theo dõi thiết bị thụ động",
+        "description": "Chọn tên thiết bị và giao diện để giám sát thụ động sự hiện diện của ngôi nhà.",
+        "data": {
+          "name": "Tên thiết bị",
+          "interfaces": "Giao diện"
+        }
+      },
+      "configure": {
+        "title": "Cấu hình giao diện",
+        "description": "Cung cấp địa chỉ mạng và/hoặc địa chỉ MAC. Đối với DHCP động, địa chỉ MAC sẽ tự động phân giải IP hiện tại.",
+        "data": {
+          "lan_ip": "IP LAN / Tên máy chủ",
+          "lan_mac": "Địa chỉ MAC LAN (DHCP)",
+          "wlan_ip": "IP WLAN / Tên máy chủ",
+          "wlan_mac": "Địa chỉ MAC của mạng WLAN (DHCP)",
+          "bluetooth_mac": "Địa chỉ MAC Bluetooth",
+          "consider_home": "Xem xét thời gian chờ ở nhà (giây)",
+          "ping_interval": "Khoảng thời gian Ping (giây)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Chọn ít nhất một giao diện.",
+      "missing_lan_credentials": "Cung cấp ít nhất một địa chỉ LAN IP hoặc LAN MAC.",
+      "missing_wlan_credentials": "Cung cấp ít nhất một địa chỉ IP WLAN hoặc địa chỉ MAC WLAN.",
+      "invalid_mac": "Định dạng địa chỉ MAC không hợp lệ (ví dụ: AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Thiết bị này đã được định cấu hình."
+    },
+    "abort": {
+      "already_configured": "Thiết bị này đã được định cấu hình."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Tùy chọn theo dõi thiết bị",
+        "description": "Cập nhật địa chỉ mạng, MAC hoặc khoảng thời gian chờ cho thiết bị này.",
+        "data": {
+          "lan_ip": "IP LAN / Tên máy chủ",
+          "lan_mac": "Địa chỉ MAC LAN (DHCP)",
+          "wlan_ip": "IP WLAN / Tên máy chủ",
+          "wlan_mac": "Địa chỉ MAC của mạng WLAN (DHCP)",
+          "bluetooth_mac": "Địa chỉ MAC Bluetooth",
+          "consider_home": "Xem xét thời gian chờ ở nhà (giây)",
+          "ping_interval": "Khoảng thời gian Ping (giây)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Cung cấp ít nhất một địa chỉ LAN IP hoặc LAN MAC.",
+      "missing_wlan_credentials": "Cung cấp ít nhất một địa chỉ IP WLAN hoặc địa chỉ MAC WLAN.",
+      "invalid_mac": "Định dạng địa chỉ MAC không hợp lệ (ví dụ: AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

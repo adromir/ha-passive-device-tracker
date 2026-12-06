@@ -1,0 +1,60 @@
+{
+  "title": "Pasīvās ierīces izsekotājs",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Pievienojiet pasīvās ierīces izsekotāju",
+        "description": "Izvēlieties ierīces nosaukumu un saskarnes, lai pasīvi uzraudzītu klātbūtni mājās.",
+        "data": {
+          "name": "Ierīces nosaukums",
+          "interfaces": "Saskarnes"
+        }
+      },
+      "configure": {
+        "title": "Konfigurēt saskarnes",
+        "description": "Norādiet tīkla adresi un/vai MAC adresi. Dinamiskā DHCP gadījumā MAC adrese automātiski atrisinās pašreizējo IP.",
+        "data": {
+          "lan_ip": "LAN IP / resursdatora nosaukums",
+          "lan_mac": "LAN MAC adrese (DHCP)",
+          "wlan_ip": "WLAN IP / resursdatora nosaukums",
+          "wlan_mac": "WLAN MAC adrese (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC adrese",
+          "consider_home": "Apsveriet mājas taimautu (sekundēs)",
+          "ping_interval": "Ping intervāls (sekundēs)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Atlasiet vismaz vienu saskarni.",
+      "missing_lan_credentials": "Norādiet vismaz LAN IP vai LAN MAC adresi.",
+      "missing_wlan_credentials": "Norādiet vismaz WLAN IP vai WLAN MAC adresi.",
+      "invalid_mac": "Nederīgs MAC adreses formāts (piemēram, AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Šī ierīce jau ir konfigurēta."
+    },
+    "abort": {
+      "already_configured": "Šī ierīce jau ir konfigurēta."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Ierīces izsekotāja opcijas",
+        "description": "Atjauniniet šīs ierīces tīkla adreses, MAC vai taimauta intervālus.",
+        "data": {
+          "lan_ip": "LAN IP / resursdatora nosaukums",
+          "lan_mac": "LAN MAC adrese (DHCP)",
+          "wlan_ip": "WLAN IP / resursdatora nosaukums",
+          "wlan_mac": "WLAN MAC adrese (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC adrese",
+          "consider_home": "Apsveriet mājas taimautu (sekundēs)",
+          "ping_interval": "Ping intervāls (sekundēs)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Norādiet vismaz LAN IP vai LAN MAC adresi.",
+      "missing_wlan_credentials": "Norādiet vismaz WLAN IP vai WLAN MAC adresi.",
+      "invalid_mac": "Nederīgs MAC adreses formāts (piemēram, AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

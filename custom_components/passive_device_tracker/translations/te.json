@@ -1,0 +1,60 @@
+{
+  "title": "నిష్క్రియ పరికర ట్రాకర్",
+  "config": {
+    "step": {
+      "user": {
+        "title": "నిష్క్రియ పరికర ట్రాకర్‌ని జోడించండి",
+        "description": "ఇంటి ఉనికిని నిష్క్రియంగా పర్యవేక్షించడానికి పరికరం పేరు మరియు ఇంటర్‌ఫేస్‌లను ఎంచుకోండి.",
+        "data": {
+          "name": "పరికరం పేరు",
+          "interfaces": "ఇంటర్‌ఫేస్‌లు"
+        }
+      },
+      "configure": {
+        "title": "ఇంటర్‌ఫేస్‌లను కాన్ఫిగర్ చేయండి",
+        "description": "నెట్‌వర్క్ చిరునామా మరియు/లేదా MAC చిరునామాను అందించండి. డైనమిక్ DHCP కోసం, MAC చిరునామా స్వయంచాలకంగా ప్రస్తుత IPని పరిష్కరిస్తుంది.",
+        "data": {
+          "lan_ip": "LAN IP / హోస్ట్ పేరు",
+          "lan_mac": "LAN MAC చిరునామా (DHCP)",
+          "wlan_ip": "WLAN IP / హోస్ట్ పేరు",
+          "wlan_mac": "WLAN MAC చిరునామా (DHCP)",
+          "bluetooth_mac": "బ్లూటూత్ MAC చిరునామా",
+          "consider_home": "హోమ్ సమయం ముగిసింది (సెకన్లు) పరిగణించండి",
+          "ping_interval": "పింగ్ విరామం (సెకన్లు)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "కనీసం ఒక ఇంటర్‌ఫేస్‌ని ఎంచుకోండి.",
+      "missing_lan_credentials": "కనీసం LAN IP లేదా LAN MAC చిరునామాను అందించండి.",
+      "missing_wlan_credentials": "కనీసం WLAN IP లేదా WLAN MAC చిరునామాను అందించండి.",
+      "invalid_mac": "చెల్లని MAC చిరునామా ఫార్మాట్ (ఉదా. AA:BB:CC:DD:EE:FF).",
+      "already_configured": "ఈ పరికరం ఇప్పటికే కాన్ఫిగర్ చేయబడింది."
+    },
+    "abort": {
+      "already_configured": "ఈ పరికరం ఇప్పటికే కాన్ఫిగర్ చేయబడింది."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "పరికర ట్రాకర్ ఎంపికలు",
+        "description": "ఈ పరికరం కోసం నెట్‌వర్క్ చిరునామాలు, MACలు లేదా గడువు ముగింపు విరామాలను నవీకరించండి.",
+        "data": {
+          "lan_ip": "LAN IP / హోస్ట్ పేరు",
+          "lan_mac": "LAN MAC చిరునామా (DHCP)",
+          "wlan_ip": "WLAN IP / హోస్ట్ పేరు",
+          "wlan_mac": "WLAN MAC చిరునామా (DHCP)",
+          "bluetooth_mac": "బ్లూటూత్ MAC చిరునామా",
+          "consider_home": "హోమ్ సమయం ముగిసింది (సెకన్లు) పరిగణించండి",
+          "ping_interval": "పింగ్ విరామం (సెకన్లు)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "కనీసం LAN IP లేదా LAN MAC చిరునామాను అందించండి.",
+      "missing_wlan_credentials": "కనీసం WLAN IP లేదా WLAN MAC చిరునామాను అందించండి.",
+      "invalid_mac": "చెల్లని MAC చిరునామా ఫార్మాట్ (ఉదా. AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

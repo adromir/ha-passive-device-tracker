@@ -1,0 +1,60 @@
+{
+  "title": "Passiewe Device Tracker",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Voeg Passive Device Tracker by",
+        "description": "Kies 'n toestelnaam en die koppelvlakke om passief te monitor vir tuisteenwoordigheid.",
+        "data": {
+          "name": "Toestelnaam",
+          "interfaces": "Koppelvlakke"
+        }
+      },
+      "configure": {
+        "title": "Stel koppelvlakke op",
+        "description": "Verskaf die netwerkadres en/of MAC-adres. Vir dinamiese DHCP, sal 'n MAC-adres outomaties die huidige IP oplos.",
+        "data": {
+          "lan_ip": "LAN IP / Gasheernaam",
+          "lan_mac": "LAN MAC-adres (DHCP)",
+          "wlan_ip": "WLAN IP / Gasheernaam",
+          "wlan_mac": "WLAN MAC-adres (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC-adres",
+          "consider_home": "Oorweeg Tuis Timeout (sekondes)",
+          "ping_interval": "Ping-interval (sekondes)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Kies ten minste een koppelvlak.",
+      "missing_lan_credentials": "Verskaf ten minste 'n LAN IP of LAN MAC adres.",
+      "missing_wlan_credentials": "Verskaf ten minste 'n WLAN IP- of WLAN MAC-adres.",
+      "invalid_mac": "Ongeldige MAC-adresformaat (bv. AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Hierdie toestel is reeds opgestel."
+    },
+    "abort": {
+      "already_configured": "Hierdie toestel is reeds opgestel."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Toestelspooropsies",
+        "description": "Dateer netwerkadresse, MAC's of uittelintervalle vir hierdie toestel op.",
+        "data": {
+          "lan_ip": "LAN IP / Gasheernaam",
+          "lan_mac": "LAN MAC-adres (DHCP)",
+          "wlan_ip": "WLAN IP / Gasheernaam",
+          "wlan_mac": "WLAN MAC-adres (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC-adres",
+          "consider_home": "Oorweeg Tuis Timeout (sekondes)",
+          "ping_interval": "Ping-interval (sekondes)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Verskaf ten minste 'n LAN IP of LAN MAC adres.",
+      "missing_wlan_credentials": "Verskaf ten minste 'n WLAN IP- of WLAN MAC-adres.",
+      "invalid_mac": "Ongeldige MAC-adresformaat (bv. AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

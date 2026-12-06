@@ -1,0 +1,60 @@
+{
+  "title": "Passiv Gerät Tracker",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Füügt Passiv Gerät Tracker",
+        "description": "Wielt en Apparatnumm an d'Interfaces fir passiv ze iwwerwaachen fir Heempräsenz.",
+        "data": {
+          "name": "Apparat Numm",
+          "interfaces": "Schnëttplazen"
+        }
+      },
+      "configure": {
+        "title": "Interfaces konfiguréieren",
+        "description": "Gitt d'Netzadress an / oder MAC Adress un. Fir dynamesch DHCP wäert eng MAC Adress automatesch déi aktuell IP léisen.",
+        "data": {
+          "lan_ip": "LAN IP / Hostnumm",
+          "lan_mac": "LAN MAC Adress (DHCP)",
+          "wlan_ip": "WLAN IP / Hostnumm",
+          "wlan_mac": "WLAN MAC Adress (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC Adress",
+          "consider_home": "Betruecht Home Timeout (Sekonnen)",
+          "ping_interval": "Ping Intervall (Sekonnen)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Wielt op d'mannst een Interface.",
+      "missing_lan_credentials": "Gitt op d'mannst eng LAN IP oder LAN MAC Adress.",
+      "missing_wlan_credentials": "Gitt op d'mannst eng WLAN IP oder WLAN MAC Adress.",
+      "invalid_mac": "Invalid MAC Adressformat (z.B. AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Dësen Apparat ass scho konfiguréiert."
+    },
+    "abort": {
+      "already_configured": "Dësen Apparat ass scho konfiguréiert."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Apparat Tracker Optiounen",
+        "description": "Update Netzwierkadressen, MACs oder Timeout-Intervalle fir dësen Apparat.",
+        "data": {
+          "lan_ip": "LAN IP / Hostnumm",
+          "lan_mac": "LAN MAC Adress (DHCP)",
+          "wlan_ip": "WLAN IP / Hostnumm",
+          "wlan_mac": "WLAN MAC Adress (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC Adress",
+          "consider_home": "Betruecht Home Timeout (Sekonnen)",
+          "ping_interval": "Ping Intervall (Sekonnen)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Gitt op d'mannst eng LAN IP oder LAN MAC Adress.",
+      "missing_wlan_credentials": "Gitt op d'mannst eng WLAN IP oder WLAN MAC Adress.",
+      "invalid_mac": "Invalid MAC Adressformat (z.B. AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

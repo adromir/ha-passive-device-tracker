@@ -1,0 +1,60 @@
+{
+  "title": "无源设备跟踪器",
+  "config": {
+    "step": {
+      "user": {
+        "title": "添加被动设备跟踪器",
+        "description": "选择设备名称和接口以被动监控家庭状态。",
+        "data": {
+          "name": "设备名称",
+          "interfaces": "接口"
+        }
+      },
+      "configure": {
+        "title": "配置接口",
+        "description": "提供网络地址和/或 MAC 地址。对于动态 DHCP，MAC 地址将自动解析当前 IP。",
+        "data": {
+          "lan_ip": "局域网 IP / 主机名",
+          "lan_mac": "局域网 MAC 地址 (DHCP)",
+          "wlan_ip": "WLAN IP / 主机名",
+          "wlan_mac": "WLAN MAC 地址 (DHCP)",
+          "bluetooth_mac": "蓝牙MAC地址",
+          "consider_home": "考虑主页超时（秒）",
+          "ping_interval": "Ping 间隔（秒）"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "至少选择一个接口。",
+      "missing_lan_credentials": "至少提供 LAN IP 或 LAN MAC 地址。",
+      "missing_wlan_credentials": "至少提供一个 WLAN IP 或 WLAN MAC 地址。",
+      "invalid_mac": "MAC 地址格式无效（例如 AA:BB:CC:DD:EE:FF）。",
+      "already_configured": "该设备已配置。"
+    },
+    "abort": {
+      "already_configured": "该设备已配置。"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "设备跟踪器选项",
+        "description": "更新该设备的网络地址、MAC 或超时间隔。",
+        "data": {
+          "lan_ip": "局域网 IP / 主机名",
+          "lan_mac": "局域网 MAC 地址 (DHCP)",
+          "wlan_ip": "WLAN IP / 主机名",
+          "wlan_mac": "WLAN MAC 地址 (DHCP)",
+          "bluetooth_mac": "蓝牙MAC地址",
+          "consider_home": "考虑主页超时（秒）",
+          "ping_interval": "Ping 间隔（秒）"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "至少提供 LAN IP 或 LAN MAC 地址。",
+      "missing_wlan_credentials": "至少提供一个 WLAN IP 或 WLAN MAC 地址。",
+      "invalid_mac": "MAC 地址格式无效（例如 AA:BB:CC:DD:EE:FF）。"
+    }
+  }
+}

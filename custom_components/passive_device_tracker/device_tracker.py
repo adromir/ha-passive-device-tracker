@@ -110,6 +110,18 @@ class PassiveDeviceTrackerEntity(ScannerEntity):
         self._cancel_bt_callback: Callable | None = None
 
     @property
+    def unique_id(self) -> str:
+        """Return a unique ID for this tracker entity (overrides ScannerEntity)."""
+        return f"{self.entry.entry_id}_tracker"
+
+    @property
+    def device_info(self) -> DeviceInfo:
+        """Return device info linking this entity to the config entry's device."""
+        return DeviceInfo(
+            identifiers={(DOMAIN, self.entry.entry_id)},
+        )
+
+    @property
     def source_type(self) -> SourceType:
         """Return the source type of the device."""
         if self._last_seen_by == INTERFACE_BLUETOOTH:

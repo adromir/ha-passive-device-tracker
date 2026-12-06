@@ -1,0 +1,60 @@
+{
+  "title": "Rastreador de dispositivo passivo",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Adicionar rastreador de dispositivo passivo",
+        "description": "Escolha um nome de dispositivo e as interfaces para monitorar passivamente a presença residencial.",
+        "data": {
+          "name": "Nome do dispositivo",
+          "interfaces": "Interfaces"
+        }
+      },
+      "configure": {
+        "title": "Configurar interfaces",
+        "description": "Forneça o endereço de rede e/ou endereço MAC. Para DHCP dinâmico, um endereço MAC resolverá automaticamente o IP atual.",
+        "data": {
+          "lan_ip": "IP/nome do host da LAN",
+          "lan_mac": "Endereço MAC da LAN (DHCP)",
+          "wlan_ip": "IP/nome do host da WLAN",
+          "wlan_mac": "Endereço MAC WLAN (DHCP)",
+          "bluetooth_mac": "Endereço MAC Bluetooth",
+          "consider_home": "Considere o tempo limite inicial (segundos)",
+          "ping_interval": "Intervalo de ping (segundos)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Selecione pelo menos uma interface.",
+      "missing_lan_credentials": "Forneça pelo menos um endereço LAN IP ou LAN MAC.",
+      "missing_wlan_credentials": "Forneça pelo menos um endereço WLAN IP ou WLAN MAC.",
+      "invalid_mac": "Formato de endereço MAC inválido (por exemplo, AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Este dispositivo já está configurado."
+    },
+    "abort": {
+      "already_configured": "Este dispositivo já está configurado."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opções do rastreador de dispositivos",
+        "description": "Atualize endereços de rede, MACs ou intervalos de tempo limite para este dispositivo.",
+        "data": {
+          "lan_ip": "IP/nome do host da LAN",
+          "lan_mac": "Endereço MAC da LAN (DHCP)",
+          "wlan_ip": "IP/nome do host da WLAN",
+          "wlan_mac": "Endereço MAC WLAN (DHCP)",
+          "bluetooth_mac": "Endereço MAC Bluetooth",
+          "consider_home": "Considere o tempo limite inicial (segundos)",
+          "ping_interval": "Intervalo de ping (segundos)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Forneça pelo menos um endereço LAN IP ou LAN MAC.",
+      "missing_wlan_credentials": "Forneça pelo menos um endereço WLAN IP ou WLAN MAC.",
+      "invalid_mac": "Formato de endereço MAC inválido (por exemplo, AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

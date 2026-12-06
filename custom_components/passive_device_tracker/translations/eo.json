@@ -1,0 +1,60 @@
+{
+  "title": "Pasiva Aparato Spurilo",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Aldoni Pasiva Aparato Spurilo",
+        "description": "Elektu aparatan nomon kaj la interfacojn por pasive monitori por hejma ĉeesto.",
+        "data": {
+          "name": "Aparato Nomo",
+          "interfaces": "Interfacoj"
+        }
+      },
+      "configure": {
+        "title": "Agordi Interfacojn",
+        "description": "Provizu la retadreson kaj/aŭ MAC-adreson. Por dinamika DHCP, MAC-adreso aŭtomate solvos la nunan IP.",
+        "data": {
+          "lan_ip": "LAN IP / Gastnomo",
+          "lan_mac": "LAN MAC-adreso (DHCP)",
+          "wlan_ip": "WLAN IP / Gastnomo",
+          "wlan_mac": "WLAN MAC-adreso (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC-adreso",
+          "consider_home": "Konsideru Hejmtempon (sekundoj)",
+          "ping_interval": "Ping-Intervalo (sekundoj)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Elektu almenaŭ unu interfacon.",
+      "missing_lan_credentials": "Provizu almenaŭ LAN IP aŭ LAN MAC-adreson.",
+      "missing_wlan_credentials": "Provizu almenaŭ WLAN IP aŭ WLAN MAC-adreson.",
+      "invalid_mac": "Nevalida MAC-adresformato (ekz. AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Ĉi tiu aparato jam estas agordita."
+    },
+    "abort": {
+      "already_configured": "Ĉi tiu aparato jam estas agordita."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Aparato Spurilo Opcioj",
+        "description": "Ĝisdatigu retajn adresojn, MAC-ojn aŭ tempointervalojn por ĉi tiu aparato.",
+        "data": {
+          "lan_ip": "LAN IP / Gastnomo",
+          "lan_mac": "LAN MAC-adreso (DHCP)",
+          "wlan_ip": "WLAN IP / Gastnomo",
+          "wlan_mac": "WLAN MAC-adreso (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC-adreso",
+          "consider_home": "Konsideru Hejmtempon (sekundoj)",
+          "ping_interval": "Ping-Intervalo (sekundoj)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Provizu almenaŭ LAN IP aŭ LAN MAC-adreson.",
+      "missing_wlan_credentials": "Provizu almenaŭ WLAN IP aŭ WLAN MAC-adreson.",
+      "invalid_mac": "Nevalida MAC-adresformato (ekz. AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}

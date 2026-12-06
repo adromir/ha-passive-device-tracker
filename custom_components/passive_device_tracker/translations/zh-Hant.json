@@ -1,0 +1,60 @@
+{
+  "title": "被動設備追蹤器",
+  "config": {
+    "step": {
+      "user": {
+        "title": "新增被動設備追蹤器",
+        "description": "選擇設備名稱和介面以被動監控家庭狀態。",
+        "data": {
+          "name": "設備名稱",
+          "interfaces": "介面"
+        }
+      },
+      "configure": {
+        "title": "配置介面",
+        "description": "提供網路位址和/或 MAC 位址。對於動態 DHCP，MAC 位址將自動解析目前 IP。",
+        "data": {
+          "lan_ip": "區域網路 IP / 主機名",
+          "lan_mac": "區域網路 MAC 位址 (DHCP)",
+          "wlan_ip": "WLAN IP / 主機名稱",
+          "wlan_mac": "WLAN MAC 位址 (DHCP)",
+          "bluetooth_mac": "藍牙MAC位址",
+          "consider_home": "考慮主頁超時（秒）",
+          "ping_interval": "Ping 間隔（秒）"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "至少選擇一個介面。",
+      "missing_lan_credentials": "至少提供 LAN IP 或 LAN MAC 位址。",
+      "missing_wlan_credentials": "至少提供一個 WLAN IP 或 WLAN MAC 位址。",
+      "invalid_mac": "MAC 位址格式無效（例如 AA:BB:CC:DD:EE:FF）。",
+      "already_configured": "該設備已配置。"
+    },
+    "abort": {
+      "already_configured": "該設備已配置。"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "裝置追蹤器選項",
+        "description": "更新該設備的網路位址、MAC 或逾時間隔。",
+        "data": {
+          "lan_ip": "區域網路 IP / 主機名",
+          "lan_mac": "區域網路 MAC 位址 (DHCP)",
+          "wlan_ip": "WLAN IP / 主機名稱",
+          "wlan_mac": "WLAN MAC 位址 (DHCP)",
+          "bluetooth_mac": "藍牙MAC位址",
+          "consider_home": "考慮主頁超時（秒）",
+          "ping_interval": "Ping 間隔（秒）"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "至少提供 LAN IP 或 LAN MAC 位址。",
+      "missing_wlan_credentials": "至少提供一個 WLAN IP 或 WLAN MAC 位址。",
+      "invalid_mac": "MAC 位址格式無效（例如 AA:BB:CC:DD:EE:FF）。"
+    }
+  }
+}

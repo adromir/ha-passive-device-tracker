@@ -1,0 +1,60 @@
+{
+  "title": "Passive Device Tracker",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Foegje Passive Device Tracker ta",
+        "description": "Kies in apparaatnamme en de ynterfaces om passyf te kontrolearjen op oanwêzigens fan thús.",
+        "data": {
+          "name": "Apparaat Namme",
+          "interfaces": "Schnittstellen"
+        }
+      },
+      "configure": {
+        "title": "Ynstelle ynterfaces",
+        "description": "Jou it netwurkadres en/of MAC-adres op. Foar dynamyske DHCP sil in MAC-adres de hjoeddeistige IP automatysk oplosse.",
+        "data": {
+          "lan_ip": "LAN IP / Hostnamme",
+          "lan_mac": "LAN MAC-adres (DHCP)",
+          "wlan_ip": "WLAN IP / Hostnamme",
+          "wlan_mac": "WLAN MAC-adres (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC-adres",
+          "consider_home": "Tink oan Home Timeout (sekonden)",
+          "ping_interval": "Ping-ynterval (sekonden)"
+        }
+      }
+    },
+    "error": {
+      "no_interfaces_selected": "Selektearje op syn minst ien ynterface.",
+      "missing_lan_credentials": "Jou op syn minst in LAN IP of LAN MAC adres.",
+      "missing_wlan_credentials": "Jou op syn minst in WLAN IP- of WLAN MAC-adres.",
+      "invalid_mac": "Unjildige MAC-adresopmaak (bgl. AA:BB:CC:DD:EE:FF).",
+      "already_configured": "Dit apparaat is al konfigurearre."
+    },
+    "abort": {
+      "already_configured": "Dit apparaat is al konfigurearre."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opsjes foar apparaat Tracker",
+        "description": "Update netwurkadressen, MAC's, of timeout-yntervallen foar dit apparaat.",
+        "data": {
+          "lan_ip": "LAN IP / Hostnamme",
+          "lan_mac": "LAN MAC-adres (DHCP)",
+          "wlan_ip": "WLAN IP / Hostnamme",
+          "wlan_mac": "WLAN MAC-adres (DHCP)",
+          "bluetooth_mac": "Bluetooth MAC-adres",
+          "consider_home": "Tink oan Home Timeout (sekonden)",
+          "ping_interval": "Ping-ynterval (sekonden)"
+        }
+      }
+    },
+    "error": {
+      "missing_lan_credentials": "Jou op syn minst in LAN IP of LAN MAC adres.",
+      "missing_wlan_credentials": "Jou op syn minst in WLAN IP- of WLAN MAC-adres.",
+      "invalid_mac": "Unjildige MAC-adresopmaak (bgl. AA:BB:CC:DD:EE:FF)."
+    }
+  }
+}
